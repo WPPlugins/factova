@@ -1,0 +1,51 @@
+Factova - third-party components
+================================
+
+Factova is distributed under the GPL-2.0-or-later. It bundles the components
+below, all under licenses compatible with the GPL-2.0-or-later. Their PHP
+namespaces have been prefixed with Factova\Vendor\ (PHP-Scoper) so that they
+never clash with copies loaded by other plugins; no other change has been made
+to their code. The full license texts are in vendor-prefixed/licenses/ and
+resources/fonts/.
+
+
+1. tFPDF 1.34 (PDF generation)
+   Authors: Ian Back, Tycho Veltmeijer; based on FPDF 1.85 by Olivier Plathey.
+   Source: https://github.com/Setasign/tFPDF (Composer package setasign/tfpdf).
+   License: GNU Lesser General Public License 2.1 (file header "LGPL",
+   Composer metadata "LGPL-2.1").
+   Files: vendor-prefixed/setasign/tfpdf/tfpdf.php, vendor-prefixed/setasign/tfpdf/font/unifont/ttfonts.php
+   License text: vendor-prefixed/licenses/tfpdf-LGPL-2.1.txt
+   Only the two PHP files are bundled (no example fonts). As the LGPL requires,
+   the bundled code is the unmodified upstream source apart from the namespace
+   prefix; you may replace it with any other version of tFPDF with the same API.
+
+2. chillerlan/php-qrcode 4.4.2 (QR code matrix)
+   Author: Smiley (chillerlan).
+   Source: https://github.com/chillerlan/php-qrcode
+   License: MIT.
+   License text: vendor-prefixed/licenses/chillerlan-php-qrcode-LICENSE.txt
+   Only the encoder and the matrix are bundled; the image, Imagick, FPDF,
+   markup and string output classes are not included. Versions 5.x and 6.x are
+   not used because they include files ported from ZXing under the Apache
+   License 2.0.
+
+3. chillerlan/php-settings-container 3.3.0 (dependency of php-qrcode)
+   Author: Smiley (chillerlan).
+   Source: https://github.com/chillerlan/php-settings-container
+   License: MIT.
+   License text: vendor-prefixed/licenses/chillerlan-php-settings-container-LICENSE.txt
+
+4. Noto Sans 2.015, Regular and Bold (font embedded in the invoice PDFs)
+   Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic).
+   License: SIL Open Font License 1.1. The font declares no Reserved Font Name.
+   Files: resources/fonts/NotoSans-Regular.ttf, resources/fonts/NotoSans-Bold.ttf
+   License text: resources/fonts/OFL.txt
+   Modification: subset with fontTools (pyftsubset) to Latin, Latin Extended,
+   Greek, Cyrillic, general punctuation and the euro, numero and trade mark
+   signs, without hinting, to reduce the size of the plugin.
+
+
+Package weight (Factova 0.1.0 after L9, built with bin/build-zip.sh): about 547 KB
+compressed and 2.0 MB unpacked (244 files), of which the bundled components take
+about 324 KB (vendor-prefixed/) and the fonts about 240 KB (resources/fonts/).

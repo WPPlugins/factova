@@ -1,0 +1,4709 @@
+# Copyright (C) 2026 alvaroalon96
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Factova – VeriFactu: AEAT invoices for WooCommerce 0.2.10\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/factova\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T10:25:24+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: factova\n"
+
+#. Plugin Name of the plugin
+#: factova.php:3
+msgid "Factova – VeriFactu: AEAT invoices for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: factova.php:4
+msgid "https://wordpress.org/plugins/factova/"
+msgstr ""
+
+#. Description of the plugin
+#: factova.php:5
+msgid "Issues VeriFactu invoices (facturas) from WooCommerce with a chained billing record, the tax QR code and automatic submission to the Spanish Tax Agency (AEAT). Block checkout and HPOS compatible."
+msgstr ""
+
+#. Author of the plugin
+#: factova.php:10
+msgid "alvaroalon96"
+msgstr ""
+
+#. Author URI of the plugin
+#: factova.php:11
+msgid "https://github.com/alvaroalonsoparrondo-a11y"
+msgstr ""
+
+#: src/Admin/AdminPage.php:90
+#: src/Admin/AdminPage.php:91
+#: src/Admin/AdminPage.php:117
+#: src/Legal/Privacy.php:116
+#: src/Pdf/CustomerScreens.php:172
+#: src/Providers/SafeModeProvider.php:149
+#: src/Providers/SafeModeProvider.php:150
+#: src/Providers/SafeModeProvider.php:154
+#: build/admin.js:49
+#: build/admin.js:56
+msgid "Invoices"
+msgstr ""
+
+#: src/Admin/AdminPage.php:98
+#: src/Admin/AdminPage.php:99
+#: src/Admin/AdminPage.php:108
+#: src/Admin/AdminPage.php:124
+msgid "Factova setup"
+msgstr ""
+
+#: src/Admin/AdminPage.php:117
+#: src/Admin/AdminPage.php:124
+msgid "Loading…"
+msgstr ""
+
+#: src/Admin/AdminPage.php:209
+msgid "Factova paused issuing invoices: the encryption key of the site changed and an administrator has to confirm it. Your invoices are safe."
+msgstr ""
+
+#: src/Admin/AdminPage.php:209
+msgid "Confirm in Tools"
+msgstr ""
+
+#: src/Admin/AdminPage.php:211
+msgid "Factova paused issuing invoices: this site looks like a copy of the shop."
+msgstr ""
+
+#: src/Admin/AdminPage.php:211
+msgid "Resolve"
+msgstr ""
+
+#: src/Admin/AdminPage.php:213
+msgid "Factova blocked issuing invoices: the check that the invoices have not been altered failed."
+msgstr ""
+
+#: src/Admin/AdminPage.php:213
+#: build/admin.js:8
+#: build/admin.js:57
+msgid "See Tools"
+msgstr ""
+
+#: src/Admin/AdminPage.php:217
+msgid "Factova paused issuing invoices: the consent texts changed in this version and you have to accept them again."
+msgstr ""
+
+#: src/Admin/AdminPage.php:217
+#: build/admin.js:8
+msgid "Accept the new texts"
+msgstr ""
+
+#: src/Admin/AdminPage.php:219
+msgid "Factova is not set up yet: paid orders wait without an invoice until you finish the setup."
+msgstr ""
+
+#: src/Admin/AdminPage.php:219
+#: build/admin.js:8
+#: build/admin.js:57
+#: build/admin.js:58
+msgid "Finish the setup"
+msgstr ""
+
+#: src/Admin/AdminPage.php:233
+msgid "Hide for a week"
+msgstr ""
+
+#: src/Admin/AdminPage.php:268
+msgid "The link has expired. Reload the page and try again."
+msgstr ""
+
+#: src/Admin/AdminPage.php:271
+#: src/Orders/OrderScreens.php:81
+#: build/admin.js:1
+msgid "You do not have permission to do this. Ask an administrator of the shop."
+msgstr ""
+
+#: src/Admin/AdminPage.php:289
+#: build/admin.js:49
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/AdminPage.php:319
+msgid "You cannot export the invoices."
+msgstr ""
+
+#: src/Admin/AdminPage.php:325
+msgid "Choose a valid date range."
+msgstr ""
+
+#: src/Admin/AdminPage.php:341
+msgid "The export could not start."
+msgstr ""
+
+#: src/Admin/CodeLabels.php:33
+msgid "General regime"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:34
+msgctxt "regime key"
+msgid "Export"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:35
+msgid "Second-hand goods, works of art, antiques and collectors' items (REBU)"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:36
+msgid "Investment gold"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:37
+msgid "Travel agencies"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:38
+msgid "Group of entities in VAT (advanced level)"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:39
+msgid "Cash accounting (criterio de caja)"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:40
+msgid "Operations subject to IPSI or IGIC"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:41
+msgid "Travel agencies acting as intermediaries (D.A. 4ª RD 1619/2012)"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:42
+msgid "Collection of fees on behalf of third parties (associations, professional bodies)"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:43
+msgid "Rental of business premises"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:44
+msgid "VAT pending accrual: works certifications for a Public Administration"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:45
+msgid "VAT pending accrual: successive supplies"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:46
+msgid "OSS or IOSS regimes"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:47
+#: src/Admin/SurchargeAdmin.php:114
+#: src/Pdf/Templates/AbstractTemplate.php:531
+#: build/admin.js:58
+msgid "Equivalence surcharge"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:48
+msgid "Agriculture, livestock and fishing (REAGYP)"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:49
+msgid "Simplified regime"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:52
+msgid "Subject and not exempt (carries VAT)"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:53
+msgid "Subject and not exempt, reverse charge (the customer pays the VAT)"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:54
+msgid "Not subject (arts. 7, 14 and others of the VAT law)"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:55
+msgid "Not subject by place-of-supply rules"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:58
+msgid "Exempt, art. 20 of the VAT law (e.g. education, health)"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:59
+msgid "Exempt, art. 21: export"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:60
+msgid "Exempt, art. 22: treated as export"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:61
+msgid "Exempt, arts. 23 and 24: customs regimes"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:62
+msgid "Exempt, art. 25: intra-Community supply"
+msgstr ""
+
+#: src/Admin/CodeLabels.php:63
+msgid "Exempt for other reasons"
+msgstr ""
+
+#: src/Admin/Display.php:64
+#: build/admin.js:1
+#: build/admin.js:49
+#: build/admin.js:67
+msgid "Production"
+msgstr ""
+
+#: src/Admin/Display.php:64
+#: build/admin.js:1
+#: build/admin.js:67
+msgid "Test"
+msgstr ""
+
+#: src/Admin/PendingService.php:203
+#: src/Admin/PendingService.php:229
+#: src/Admin/PendingService.php:360
+#: src/Admin/PendingService.php:396
+#: src/Admin/PendingService.php:440
+#: src/Admin/PendingService.php:472
+#: src/Orders/OrderScreens.php:85
+msgid "Order not found."
+msgstr ""
+
+#: src/Admin/PendingService.php:206
+#: src/Rest/ErrorMessages.php:36
+msgid "Confirm that this sale is invoiced by the main company."
+msgstr ""
+
+#: src/Admin/PendingService.php:210
+msgid "This order is being released right now. Reload Pending in a moment."
+msgstr ""
+
+#: src/Admin/PendingService.php:233
+msgid "This order already has an invoice: it cannot be moved to another NIF. Corrective invoices are always issued by the issuer of the invoice."
+msgstr ""
+
+#: src/Admin/PendingService.php:237
+msgid "This order is not held for another issuer: it cannot be released to the main NIF."
+msgstr ""
+
+#. translators: 1: user name, 2: hold reason code.
+#: src/Admin/PendingService.php:299
+#, php-format
+msgid "Factova: %1$s confirmed that this sale is invoiced by the main company. It was held for another issuer (%2$s); it will never be invoiced with that NIF. The invoice is not issued yet: see Pending."
+msgstr ""
+
+#. translators: 1: user name, 2: invoice number, 3: company name, 4: its NIF, 5: hold reason code.
+#: src/Admin/PendingService.php:305
+#, php-format
+msgid "Factova: %1$s confirmed that this sale is invoiced by the main company. Invoice %2$s issued by %3$s (NIF %4$s). It was held for another issuer (%5$s)."
+msgstr ""
+
+#: src/Admin/PendingService.php:319
+msgid "The order was released to the main NIF; it has nothing to invoice now."
+msgstr ""
+
+#: src/Admin/PendingService.php:400
+msgid "This order is not waiting for the check of an EU VAT number."
+msgstr ""
+
+#. translators: %s: EU VAT number.
+#: src/Admin/PendingService.php:417
+#, php-format
+msgid "Factova: the EU VAT number %s was confirmed as valid in VIES by the shop (sale without Spanish VAT to a business of another EU country)."
+msgstr ""
+
+#: src/Admin/PendingService.php:454
+msgid "Nothing is left to correct: the invoice is already fully corrected."
+msgstr ""
+
+#: src/Admin/PendingService.php:468
+#: src/Admin/PendingService.php:514
+msgid "Refund not found."
+msgstr ""
+
+#: src/Admin/PendingService.php:482
+msgid "The parts must add up exactly to the refunded amount."
+msgstr ""
+
+#: src/Admin/PendingService.php:500
+#: src/Admin/PendingService.php:531
+msgid "Nothing to issue for this refund."
+msgstr ""
+
+#: src/Admin/SurchargeAdmin.php:111
+#: src/Legal/Privacy.php:78
+#: src/Legal/Privacy.php:93
+msgid "Invoices (Factova)"
+msgstr ""
+
+#: src/Admin/SurchargeAdmin.php:119
+msgid "This customer is a retailer under the equivalence surcharge"
+msgstr ""
+
+#: src/Admin/SurchargeAdmin.php:121
+msgid "Their orders add the surcharge (5.2 %, 1.4 % or 0.5 %, according to the VAT rate) and always get a complete invoice with their NIF. Tick it only if the customer has told you they are under this special regime."
+msgstr ""
+
+#: src/Alerts/AlertService.php:61
+msgid "The AEAT rejected a billing record. Open the invoice in Facturas > Invoices: its detail says why. If the NIF or the name of the customer do not match the census of the AEAT (error 1239), correct them with «Correct the record (subsanación)»."
+msgstr ""
+
+#: src/Alerts/AlertService.php:62
+msgid "The AEAT accepted invoices but warns about a problem. Open each one in Facturas > Invoices: correct it (subsanación) if needed, or mark it «Reviewed, no changes needed»."
+msgstr ""
+
+#: src/Alerts/AlertService.php:63
+msgid "The AEAT could not be reached: the records will be sent again automatically."
+msgstr ""
+
+#: src/Alerts/AlertService.php:64
+msgid "Some billing records have been waiting to be sent for more than 24 hours."
+msgstr ""
+
+#: src/Alerts/AlertService.php:65
+msgid "The AEAT refused a submission as a whole: sending is paused and will be retried."
+msgstr ""
+
+#: src/Alerts/AlertService.php:66
+msgid "The certificate could not be used to send to the AEAT: sending is paused. Upload a valid certificate."
+msgstr ""
+
+#: src/Alerts/AlertService.php:67
+msgid "The certificate used to send to the AEAT expires soon. Renew it and upload the new one."
+msgstr ""
+
+#: src/Alerts/AlertService.php:68
+msgid "Sending to the AEAT is paused because the consent was withdrawn."
+msgstr ""
+
+#: src/Alerts/AlertService.php:69
+msgid "The integrity check of the invoice chain failed: issuing is blocked. Do not edit the database; see Facturas > Tools."
+msgstr ""
+
+#: src/Alerts/AlertService.php:70
+msgid "The consent texts of Factova changed: issuing and sending are paused until you accept them again in the setup."
+msgstr ""
+
+#: src/Alerts/AlertService.php:71
+msgid "The encryption key of the site changed (security keys of wp-config.php or FACTOVA_SECRET). Issuing is paused: confirm the change in Facturas > Tools."
+msgstr ""
+
+#: src/Alerts/AlertService.php:72
+msgid "This site looks like a copy of the shop: issuing and sending are paused until an administrator resolves it."
+msgstr ""
+
+#: src/Alerts/AlertService.php:73
+msgid "The AEAT already had an invoice with this number. It happens after restoring a backup, or when another shop or program invoices with your NIF and the same series (also in the test environment). Do not issue more invoices: go to Facturas > Tools > Restored backup. If another system uses your NIF, give Factova its own series prefixes in Settings. Issuing of invoices of this issuer is paused (all its series, in that environment) and orders wait in Pending until the recovery."
+msgstr ""
+
+#: src/Alerts/AlertService.php:74
+msgid "Some orders are waiting for their invoice. Review them in Facturas > Pending."
+msgstr ""
+
+#: src/Alerts/AlertService.php:75
+msgid "A corrective invoice is waiting in Facturas > Pending: an invoiced order was cancelled, or a refund needs your review."
+msgstr ""
+
+#: src/Alerts/AlertService.php:76
+msgid "The AEAT rejected a corrective invoice. Correct it (subsanación) from Facturas."
+msgstr ""
+
+#: src/Alerts/AlertService.php:77
+msgid "The AEAT answer did not include every record sent: they will be sent again."
+msgstr ""
+
+#. translators: %d: number of invoices not listed.
+#: src/Alerts/AlertService.php:211
+#: build/admin.js:15
+#, php-format,js-format
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Alerts/AlertService.php:227
+#: build/admin.js:1
+msgid "no description"
+msgstr ""
+
+#. translators: %s: message of the AEAT.
+#: src/Alerts/AlertService.php:230
+#: build/admin.js:2
+#, php-format,js-format
+msgid "The AEAT warns about: %s"
+msgstr ""
+
+#. translators: 1: message of the AEAT, 2: its error code.
+#: src/Alerts/AlertService.php:233
+#: build/admin.js:3
+#, php-format,js-format
+msgid "The AEAT warns about: %1$s (code %2$d)"
+msgstr ""
+
+#. translators: 1: site name, 2: alert text.
+#: src/Alerts/AlertService.php:344
+#, php-format
+msgid "[%1$s] Factova: %2$s"
+msgstr ""
+
+#. translators: %d: number of times.
+#: src/Alerts/AlertService.php:349
+#, php-format
+msgid "It happened %d time since the last email."
+msgid_plural "It happened %d times since the last email."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Checkout/BlocksFields.php:47
+#: src/Checkout/ClassicFields.php:50
+msgid "I need a complete invoice (with tax ID)"
+msgstr ""
+
+#: src/Checkout/BlocksFields.php:55
+#: src/Checkout/ClassicFields.php:57
+#: build/admin.js:20
+msgid "Tax ID (NIF, NIE, CIF or EU VAT number)"
+msgstr ""
+
+#: src/Checkout/ClassicFields.php:66
+msgid "Required for a complete invoice and for large orders."
+msgstr ""
+
+#: src/Checkout/Rules.php:53
+msgid "The tax ID is not a valid Spanish NIF, NIE or CIF. Check the number and the control letter."
+msgstr ""
+
+#: src/Checkout/Rules.php:54
+msgid "The tax ID is not valid for the billing country. For EU companies, type the VAT number with its country prefix (for example DE123456789)."
+msgstr ""
+
+#. translators: %s: amount, e.g. 400,00 €.
+#: src/Checkout/Rules.php:63
+#, php-format
+msgid "Please enter your tax ID (NIF/NIE/CIF or EU VAT number). It is required for a complete invoice and for orders above %s."
+msgstr ""
+
+#: src/Compat/InvoicePlugins.php:116
+msgid "Another invoicing system is active on this site. Two systems invoicing the same orders produce duplicate numbering and invoices outside VERI*FACTU. If it issues invoices for your orders, turn its invoices off (its packing slips can stay) and let Factova issue them. Factova does not block or deactivate anything."
+msgstr ""
+
+#: src/Compat/Requirements.php:138
+msgid "Factova is not issuing invoices."
+msgstr ""
+
+#: src/Compat/Requirements.php:139
+msgid "Orders are not affected, but no invoice will be issued until this is fixed:"
+msgstr ""
+
+#. translators: 1: required PHP version, 2: current PHP version.
+#: src/Compat/Requirements.php:156
+#, php-format
+msgid "PHP %1$s or later is required (this server runs %2$s)."
+msgstr ""
+
+#. translators: 1: required WordPress version, 2: current WordPress version.
+#: src/Compat/Requirements.php:159
+#, php-format
+msgid "WordPress %1$s or later is required (this site runs %2$s)."
+msgstr ""
+
+#: src/Compat/Requirements.php:161
+msgid "WooCommerce must be installed and active."
+msgstr ""
+
+#. translators: 1: required WooCommerce version, 2: current WooCommerce version.
+#: src/Compat/Requirements.php:164
+#, php-format
+msgid "WooCommerce %1$s or later is required (this site runs %2$s)."
+msgstr ""
+
+#. translators: %s: comma-separated list of PHP extensions.
+#: src/Compat/Requirements.php:167
+#, php-format
+msgid "These PHP extensions are missing: %s. Ask your hosting provider to enable them."
+msgstr ""
+
+#. translators: %s: technical detail.
+#: src/Compat/Requirements.php:170
+#, php-format
+msgid "The database tables could not be created with the InnoDB engine, which is needed for transactions (%s). Ask your hosting provider to enable InnoDB and deactivate and activate Factova again."
+msgstr ""
+
+#: src/Legal/Privacy.php:59
+msgid "Invoices and the Spanish Tax Agency (AEAT)"
+msgstr ""
+
+#: src/Legal/Privacy.php:60
+msgid "When we issue an invoice for your order, our invoicing system generates a billing record and sends it to the Spanish Tax Agency (Agencia Estatal de Administración Tributaria, AEAT) through its VERI*FACTU service, as required by Royal Decree 1007/2023 and Order HAC/1177/2024. The record contains our tax data, the invoice number and date, the amounts and taxes and, on complete invoices, your name or company name and your tax identification number. The legal basis is the fulfilment of a legal obligation (art. 6.1.c GDPR)."
+msgstr ""
+
+#: src/Legal/Privacy.php:61
+msgid "Complete invoices also show your billing address, as the invoicing rules require (art. 6 of Royal Decree 1619/2012). It is kept with the invoice and is not sent to the AEAT."
+msgstr ""
+
+#: src/Legal/Privacy.php:62
+msgid "The invoice includes a QR code. Scanning it opens a page of the AEAT where you can check that the invoice was reported; our shop does not receive any data when you do it."
+msgstr ""
+
+#: src/Legal/Privacy.php:63
+msgid "If you ask for a complete invoice with a VAT number of another EU country and we have enabled the check, we send that number to the VIES service of the European Commission to confirm it is valid."
+msgstr ""
+
+#: src/Legal/Privacy.php:64
+msgid "We keep invoices and billing records for the period required by tax law, even if you ask us to delete your account. You can request a copy of your invoices at any time."
+msgstr ""
+
+#: src/Legal/Privacy.php:120
+msgid "Invoice number"
+msgstr ""
+
+#: src/Legal/Privacy.php:124
+#: build/admin.js:26
+msgid "Issue date"
+msgstr ""
+
+#: src/Legal/Privacy.php:128
+#: build/admin.js:25
+#: build/admin.js:26
+#: build/admin.js:54
+#: build/admin.js:56
+#: build/admin.js:62
+msgid "Type"
+msgstr ""
+
+#: src/Legal/Privacy.php:132
+#: src/Pdf/Templates/AbstractTemplate.php:556
+#: build/admin.js:26
+#: build/admin.js:56
+#: build/admin.js:57
+msgid "Total"
+msgstr ""
+
+#: src/Legal/Privacy.php:136
+msgid "Customer data on the invoice"
+msgstr ""
+
+#: src/Legal/Privacy.php:141
+msgid "Customer address on the invoice"
+msgstr ""
+
+#: src/Legal/Privacy.php:146
+#: build/admin.js:26
+#: build/admin.js:56
+#: build/admin.js:57
+msgid "Order"
+msgstr ""
+
+#: src/Legal/Privacy.php:179
+msgid "Invoices and billing records are kept by legal obligation (tax law; art. 17.3.b GDPR) and were not erased."
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Orders/CancelledInvoices.php:222
+#, php-format
+msgid "Cancellation of order %s"
+msgstr ""
+
+#: src/Orders/HoldReason.php:83
+msgid "Factova setup is not finished: the invoice will be issued when you finish it (unless you confirm a later «Start invoicing from» day)."
+msgstr ""
+
+#: src/Orders/HoldReason.php:84
+msgid "No issuer (company or self-employed) is configured."
+msgstr ""
+
+#: src/Orders/HoldReason.php:85
+msgid "Only orders in euros can be invoiced in this version."
+msgstr ""
+
+#: src/Orders/HoldReason.php:86
+msgid "A tax rate of the order has no reviewed fiscal mapping. Review it in Facturas > Settings > Taxes, save, and press Issue here."
+msgstr ""
+
+#: src/Orders/HoldReason.php:87
+msgid "The tax amount of the order does not match base × rate."
+msgstr ""
+
+#: src/Orders/HoldReason.php:88
+msgid "The order total does not match the sum of bases and taxes."
+msgstr ""
+
+#: src/Orders/HoldReason.php:89
+msgid "Above the simplified invoice limit and without the customer's tax ID. Ask the customer for it, add it to the order (billing details) and press Issue."
+msgstr ""
+
+#: src/Orders/HoldReason.php:90
+msgid "The customer asked for a complete invoice but the tax ID is missing or not valid."
+msgstr ""
+
+#: src/Orders/HoldReason.php:91
+msgid "Customer under the equivalence surcharge without a tax ID: a complete invoice is required."
+msgstr ""
+
+#: src/Orders/HoldReason.php:92
+msgid "This operation requires a complete invoice with the customer's tax ID."
+msgstr ""
+
+#: src/Orders/HoldReason.php:93
+msgid "The invoice would break an AEAT rule, so it was not issued. It is usually the tax mapping: review it in Facturas > Settings > Taxes (the technical detail says which rule), then press Issue here."
+msgstr ""
+
+#: src/Orders/HoldReason.php:94
+msgid "Held by an extension."
+msgstr ""
+
+#: src/Orders/HoldReason.php:95
+msgid "Amount-only refund of an invoice with several tax rates: confirm how the amount is split before the corrective invoice is issued."
+msgstr ""
+
+#: src/Orders/HoldReason.php:96
+msgid "More than four years since the original invoice: no corrective invoice can be issued."
+msgstr ""
+
+#: src/Orders/HoldReason.php:97
+msgid "This site looks like a copy of the shop: issuing is paused until an administrator resolves it in Facturas > Tools."
+msgstr ""
+
+#: src/Orders/HoldReason.php:98
+msgid "The database looks restored from an older backup: issuing is blocked until the recovery in Facturas > Tools."
+msgstr ""
+
+#: src/Orders/HoldReason.php:99
+msgid "The integrity check of the invoice chain failed: issuing is blocked. See Facturas > Tools."
+msgstr ""
+
+#: src/Orders/HoldReason.php:100
+msgid "The order belongs to another company or self-employed (issuer) that is not available now (it is managed by an extension that is not active, or the issuer was retired). It is never invoiced with the main NIF on its own: reactivate the extension, or invoice it with the main NIF from Pending with your express confirmation."
+msgstr ""
+
+#: src/Orders/HoldReason.php:101
+msgid "The series chosen for this invoice is not valid (its code must be letters only and the format must start with it and include the year)."
+msgstr ""
+
+#: src/Orders/HoldReason.php:102
+msgid "The consent texts changed in this version of Factova: accept them again in the setup (Consent step) so invoices are issued and sent again."
+msgstr ""
+
+#: src/Orders/HoldReason.php:103
+msgid "The invoice number already exists (two series produce the same numbers?). Check the series in Settings and issue it again."
+msgstr ""
+
+#: src/Orders/HoldReason.php:104
+msgid "This order was paid while Factova was not working (it was deactivated, a requirement failed or there was an error). Press Issue to make its invoice now."
+msgstr ""
+
+#: src/Orders/HoldReason.php:105
+msgid "The encryption key of the site changed (security keys or FACTOVA_SECRET): issuing is paused until an administrator confirms it in Facturas > Tools."
+msgstr ""
+
+#: src/Orders/HoldReason.php:106
+msgid "Cancelled with invoice: the order was invoiced and is now cancelled, failed or pending payment. An invoice is never cancelled at the AEAT; issue the proposed corrective invoice for the outstanding amount, or refund the order in WooCommerce."
+msgstr ""
+
+#: src/Orders/HoldReason.php:107
+msgid "The order is paid again, but its invoice was fully corrected (for example after a cancellation): issue a new invoice for it from Pending."
+msgstr ""
+
+#: src/Orders/HoldReason.php:108
+msgid "The order is no longer cancelled, failed or pending payment: no corrective invoice is issued. Reload Pending."
+msgstr ""
+
+#: src/Orders/HoldReason.php:109
+msgid "The refund is larger than what is left to correct of the invoice (another corrective invoice already corrected part of it). Review the order: no corrective invoice was issued."
+msgstr ""
+
+#: src/Orders/HoldReason.php:110
+msgid "The corrective invoice would correct more than what is left of the invoice (another corrective invoice was issued meanwhile). Reload Pending."
+msgstr ""
+
+#: src/Orders/HoldReason.php:111
+msgid "Confirm in Facturas > Tools that this site is a copy. Until then nothing is issued, neither in production nor in test."
+msgstr ""
+
+#: src/Orders/HoldReason.php:112
+msgid "This installation is already in production: no invoice is issued in the test environment. Review the environment in Facturas > Overview."
+msgstr ""
+
+#: src/Orders/HoldReason.php:113
+msgid "Sale without VAT to a business of another EU country. It goes without Spanish VAT only if its EU VAT number is valid in VIES: goods shipped to it are an intra-Community supply (exempt, E5) and services or products without shipping are not subject in Spain (reverse charge, the row «Services and products without shipping to a business of another EU country» of the tax mapping). Check the number in VIES (ec.europa.eu/taxation_customs/vies) and confirm it here with «I checked the VAT number», or enable the VIES check in Settings. If the number is not valid, the sale carries Spanish VAT: correct the order in WooCommerce and press Issue."
+msgstr ""
+
+#: src/Orders/HoldReason.php:114
+msgid "Sale without VAT to a business of another EU country, but the goods are delivered in Spain (shipping address in the peninsula or the Balearic Islands). An intra-Community supply (exempt, E5) needs the goods transported to another EU country, so this sale carries Spanish VAT. If the address is right, charge the Spanish VAT: edit the order in WooCommerce, recalculate the taxes (or ask the customer to pay it) and press Issue. If the goods really go to another EU country, correct the shipping address of the order and press Issue."
+msgstr ""
+
+#: src/Orders/HoldReason.php:115
+msgid "Sale without VAT to a business of another EU country with a product that no longer exists in the shop, so Factova cannot tell whether it was goods shipped (intra-Community supply, E5) or a service (not subject, N2). Restore the product (or recreate it with the same shipping setting and change it in the order), then press Issue; or issue the invoice by hand with your adviser."
+msgstr ""
+
+#: src/Orders/HoldReason.php:116
+msgid "The order ships goods to the Canary Islands, Ceuta or Melilla, which are outside the Spanish VAT: it is an export (exempt, art. 21 of the VAT law) and must not carry VAT. WooCommerce charged VAT because its tax rates do not exclude those provinces, or because it calculates the tax by the billing address. 1) In WooCommerce > Settings > Tax, set «Calculate tax based on» to «Customer shipping address» (the goods are taxed where they are delivered). 2) In every tax class (Standard, Reduced rate…), add rows with country ES and provinces GC, TF, CE and ML at 0 % and drag them above the general row of Spain. Then recalculate the order (or refund the VAT to the customer) and press Issue."
+msgstr ""
+
+#: src/Orders/HoldReason.php:117
+msgid "Sale without VAT to a consumer of another EU country. Distance sales carry Spanish VAT (or, above 10,000 € a year with the OSS, the VAT of the customer's country). Add the VAT rates for EU countries in WooCommerce > Settings > Tax, recalculate the order and press Issue. Only if you declare these sales in the OSS and WooCommerce does not charge their VAT, choose 17 + N2 in the row «Consumers of other EU countries without VAT, declared in the OSS» of Facturas > Settings > Taxes (never change «Other sales without tax», which is for sales in Spain). If the customer is a business, add its EU VAT number to the order."
+msgstr ""
+
+#: src/Orders/HoldReason.php:118
+msgid "The security keys of wp-config.php are missing or are the sample ones: add FACTOVA_SECRET to wp-config.php before issuing."
+msgstr ""
+
+#: src/Orders/HoldReason.php:123
+msgid "The order has no VAT (0 %) and Factova needs to know why. In Facturas > Settings > Taxes, in «Other sales without tax», choose whether these sales are exempt (E1-E6, with your adviser) or not subject (N1, N2), tick that you reviewed it and save. Then press Issue here."
+msgstr ""
+
+#: src/Orders/HoldReason.php:124
+msgid "The order sells services or products without shipping, without VAT, to a business of another EU country. That is not an intra-Community supply of goods (E5): it is usually not subject in Spain by place-of-supply rules (N2, art. 69 of the VAT law, the customer pays the VAT in its country). Review the row «Services and products without shipping to a business of another EU country» in Facturas > Settings > Taxes with your adviser, save, and press Issue here."
+msgstr ""
+
+#: src/Orders/HoldReason.php:125
+msgid "The order has no VAT and its case (export or intra-Community supply) has no valid reviewed mapping. Review it in Facturas > Settings > Taxes, save, and press Issue here."
+msgstr ""
+
+#: src/Orders/HoldReason.php:129
+msgid "A tax rate of the order is mapped with a code that a tax rate cannot use any more (for example E5 or E2 in an «EU zero rate»). Export and intra-Community supply are decided by Factova for each order (VIES number, goods or services, destination). In Facturas > Settings > Taxes, the rate shows «Not reviewed» and why: map it to what applies to sales in Spain, save, and press Issue here."
+msgstr ""
+
+#: src/Orders/HoldReason.php:131
+msgid "The invoice could not be issued yet; it will be retried."
+msgstr ""
+
+#. translators: 1: order total, 2: invoice total.
+#: src/Orders/InvoiceDifferences.php:56
+#, php-format
+msgid "total %1$s in the order, %2$s in the invoice"
+msgstr ""
+
+#: src/Orders/InvoiceDifferences.php:62
+msgid "customer tax ID"
+msgstr ""
+
+#: src/Orders/InvoiceDifferences.php:74
+msgid "customer name or company name"
+msgstr ""
+
+#: src/Orders/InvoiceDifferences.php:82
+msgid "customer address"
+msgstr ""
+
+#. translators: 1: invoice number, 2: list of differences.
+#: src/Orders/InvoiceDifferences.php:101
+#, php-format
+msgid "The order differs from invoice %1$s (%2$s). The invoice does not change: issue a corrective invoice if needed."
+msgstr ""
+
+#: src/Orders/InvoiceFilter.php:67
+msgid "All invoice statuses"
+msgstr ""
+
+#: src/Orders/InvoiceFilter.php:68
+msgid "With invoice"
+msgstr ""
+
+#: src/Orders/InvoiceFilter.php:69
+msgid "Without invoice"
+msgstr ""
+
+#: src/Orders/InvoiceFilter.php:70
+msgid "Pending invoice (held)"
+msgstr ""
+
+#: src/Orders/InvoiceFilter.php:71
+msgid "Pending sending to the AEAT"
+msgstr ""
+
+#: src/Orders/InvoiceFilter.php:72
+#: src/Orders/OrderScreens.php:449
+msgid "Accepted by the AEAT"
+msgstr ""
+
+#: src/Orders/InvoiceFilter.php:73
+#: src/Orders/OrderScreens.php:450
+#: build/admin.js:1
+#: build/admin.js:25
+msgid "Accepted with errors"
+msgstr ""
+
+#: src/Orders/InvoiceFilter.php:74
+#: src/Orders/OrderScreens.php:451
+msgid "Rejected by the AEAT"
+msgstr ""
+
+#: src/Orders/InvoiceFilter.php:83
+msgid "Filter by invoice status"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:112
+#: src/Orders/OrderScreens.php:116
+#: src/Pdf/CustomerScreens.php:146
+#: src/Pdf/Templates/AbstractTemplate.php:123
+#: build/admin.js:26
+msgid "Invoice"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:207
+msgid "On hold"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:209
+msgid "No invoice"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:219
+msgid "VERI*FACTU invoice"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:255
+msgid "No invoice yet."
+msgstr ""
+
+#. translators: %s: day of «Start invoicing from».
+#: src/Orders/OrderScreens.php:263
+#, php-format
+msgid "Order before «Start invoicing from» (%s): Factova does not invoice it. If it needs an invoice, issue it now or move the day back in Settings."
+msgstr ""
+
+#: src/Orders/OrderScreens.php:269
+msgid "Issue the invoice now"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:273
+msgid "Complete invoice requested:"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:273
+#: src/Tools/Doctor.php:62
+#: src/Tools/Doctor.php:63
+#: src/Tools/Doctor.php:66
+#: src/Tools/Doctor.php:67
+#: build/admin.js:67
+msgid "Yes"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:273
+#: src/Tools/Doctor.php:62
+#: src/Tools/Doctor.php:66
+#: build/admin.js:54
+#: build/admin.js:67
+msgid "No"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:274
+msgid "Tax ID:"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:282
+msgid "The invoice is already issued. If you edit the order, the invoice does not change; to correct it, issue a corrective invoice."
+msgstr ""
+
+#. translators: %s: amount.
+#: src/Orders/OrderScreens.php:333
+#, php-format
+msgid "Left to correct: %s"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:336
+msgid "Review in Pending"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:340
+msgid "Nothing left to correct."
+msgstr ""
+
+#: src/Orders/OrderScreens.php:361
+#: src/Pdf/CorrectiveInvoiceEmail.php:72
+#: src/Pdf/CustomerScreens.php:152
+#: src/Pdf/Templates/AbstractTemplate.php:121
+#: build/admin.js:30
+msgid "Corrective invoice"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:365
+#: build/admin.js:25
+msgid "Fully corrected"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:367
+#: build/admin.js:25
+msgid "Partly corrected"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:369
+msgid "PDF"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:422
+msgid "EU VAT number valid according to VIES"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:423
+msgid "EU VAT number not valid according to VIES"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:424
+msgid "VIES could not be checked"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:452
+msgid "Corrected"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:453
+#: build/admin.js:1
+msgid "Pending sending"
+msgstr ""
+
+#: src/Orders/OrderScreens.php:454
+msgid "Issued"
+msgstr ""
+
+#. translators: 1: corrective invoice number, 2: type (R1-R5), 3: amount, 4: corrected invoice number.
+#: src/Orders/RectificationEvents.php:81
+#, php-format
+msgid "Factova: corrective invoice %1$s (%2$s) issued for %3$s. It corrects invoice %4$s."
+msgstr ""
+
+#. translators: %s: amount.
+#: src/Orders/RectificationEvents.php:125
+#, php-format
+msgid "Factova: the order has an invoice and is no longer paid. A corrective invoice for %s is proposed in Facturas > Pending. The invoice is never cancelled at the AEAT."
+msgstr ""
+
+#. translators: 1: refund id, 2: reason.
+#: src/Orders/RectificationEvents.php:130
+#, php-format
+msgid "Factova: the corrective invoice of refund #%1$d is waiting in Facturas > Pending. %2$s"
+msgstr ""
+
+#. translators: %s: corrective invoice number.
+#: src/Orders/RectificationEvents.php:181
+#, php-format
+msgid "Factova: the AEAT rejected corrective invoice %s. Correct it (subsanación) from Facturas."
+msgstr ""
+
+#. translators: 1: refund id, 2: invoice number.
+#: src/Orders/RefundMapper.php:245
+#, php-format
+msgid "Factova: refund #%1$d needs no corrective invoice: invoice %2$s is already fully corrected (for example by the corrective invoice of the cancellation)."
+msgstr ""
+
+#. translators: %s: day of «Start invoicing from».
+#: src/Orders/Triggers.php:426
+#, php-format
+msgid "Factova does not invoice this order: it is before «Start invoicing from» (%s). If it needs an invoice, issue it from this box or move the day back in Settings."
+msgstr ""
+
+#: src/Pdf/CorrectiveInvoiceEmail.php:48
+msgid "Corrective invoice (Factova)"
+msgstr ""
+
+#: src/Pdf/CorrectiveInvoiceEmail.php:49
+msgid "Sends the customer the PDF of a corrective invoice issued without a WooCommerce refund, for example when an invoiced order is cancelled. With a refund, the PDF goes in the refund email."
+msgstr ""
+
+#: src/Pdf/CorrectiveInvoiceEmail.php:63
+msgid "Corrective invoice {invoice_number} for your order {order_number}"
+msgstr ""
+
+#. translators: 1: corrective invoice number, 2: order number.
+#: src/Pdf/CorrectiveInvoiceEmail.php:131
+#, php-format
+msgid "We attach corrective invoice %1$s for your order %2$s. It corrects the invoice of the order; you do not need to do anything."
+msgstr ""
+
+#. translators: 1: corrective invoice number, 2: invoice it corrects.
+#: src/Pdf/CustomerScreens.php:184
+#, php-format
+msgid "Corrective invoice %1$s (corrects %2$s)"
+msgstr ""
+
+#. translators: %s: corrective invoice number.
+#: src/Pdf/CustomerScreens.php:186
+#, php-format
+msgid "Corrective invoice %s"
+msgstr ""
+
+#. translators: %s: invoice number.
+#: src/Pdf/CustomerScreens.php:189
+#: build/admin.js:26
+#, php-format,js-format
+msgid "Invoice %s"
+msgstr ""
+
+#: src/Pdf/Download.php:118
+#: src/Pdf/Download.php:137
+msgid "You cannot download this invoice."
+msgstr ""
+
+#: src/Pdf/Download.php:124
+msgid "The invoice could not be prepared right now. Please try again in a few minutes."
+msgstr ""
+
+#: src/Pdf/Download.php:141
+msgid "Invoice not found."
+msgstr ""
+
+#. translators: %s: invoice links.
+#: src/Pdf/OrderInvoiceBlock.php:68
+#, php-format
+msgid "Download your invoice: %s"
+msgstr ""
+
+#: src/Pdf/OrderInvoiceBlock.php:69
+msgid "You will receive the invoice by email."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:119
+msgid "Simplified invoice"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:120
+msgid "Invoice (replacing simplified invoices)"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:122
+msgid "Corrective simplified invoice"
+msgstr ""
+
+#. translators: %s: invoice number.
+#: src/Pdf/Templates/AbstractTemplate.php:156
+#, php-format
+msgid "Number: %s"
+msgstr ""
+
+#. translators: %s: date DD-MM-YYYY.
+#: src/Pdf/Templates/AbstractTemplate.php:158
+#, php-format
+msgid "Issue date: %s"
+msgstr ""
+
+#. translators: %s: date DD-MM-YYYY.
+#: src/Pdf/Templates/AbstractTemplate.php:162
+#, php-format
+msgid "Operation date: %s"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:415
+#: build/admin.js:58
+#: build/admin.js:65
+msgid "Issuer"
+msgstr ""
+
+#. translators: 1: identifier, 2: country code.
+#: src/Pdf/Templates/AbstractTemplate.php:435
+#, php-format
+msgid "Tax ID: %1$s (%2$s)"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:448
+#: build/admin.js:19
+#: build/admin.js:25
+#: build/admin.js:26
+#: build/admin.js:56
+msgid "Customer"
+msgstr ""
+
+#. translators: 1: invoice number, 2: date.
+#: src/Pdf/Templates/AbstractTemplate.php:488
+#, php-format
+msgid "Corrects invoice %1$s of %2$s."
+msgstr ""
+
+#. translators: %s: list of invoice numbers.
+#: src/Pdf/Templates/AbstractTemplate.php:493
+#, php-format
+msgid "Replaces the simplified invoices %s."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:496
+msgid "Correction by substitution."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:496
+msgid "Correction by differences."
+msgstr ""
+
+#. translators: %s: description of the operation.
+#: src/Pdf/Templates/AbstractTemplate.php:499
+#, php-format
+msgid "Description: %s"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:512
+#: build/admin.js:21
+msgid "Concept"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:512
+msgid "Qty."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:512
+msgid "Amount (excl. tax)"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:531
+msgid "Tax base"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:531
+#: build/admin.js:27
+msgid "Rate"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:531
+msgid "Tax"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:547
+msgid "Total tax base"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:549
+msgid "Total tax"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:552
+msgid "Total equivalence surcharge"
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:571
+msgid "VAT exempt operation (art. 20 Ley 37/1992)."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:572
+msgid "VAT exempt operation: export (art. 21 Ley 37/1992)."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:573
+msgid "VAT exempt operation (art. 22 Ley 37/1992)."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:574
+msgid "VAT exempt operation (arts. 23 and 24 Ley 37/1992)."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:575
+msgid "VAT exempt intra-Community supply (art. 25 Ley 37/1992)."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:576
+msgid "VAT exempt operation (Ley 37/1992)."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:580
+msgid "Reverse charge: the customer is liable for the VAT."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:581
+msgid "Operation not subject to VAT (arts. 7, 14 Ley 37/1992 and others)."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:582
+msgid "Operation not subject to Spanish VAT under the place-of-supply rules."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:586
+msgid "Operation under the equivalence surcharge scheme."
+msgstr ""
+
+#: src/Pdf/Templates/AbstractTemplate.php:589
+msgid "Operation under the One-Stop Shop (OSS) scheme."
+msgstr ""
+
+#: src/Pdf/Templates/ClassicTemplate.php:45
+#: build/admin.js:59
+msgid "Classic"
+msgstr ""
+
+#: src/Pdf/Templates/ModernTemplate.php:45
+#: build/admin.js:59
+msgid "Modern"
+msgstr ""
+
+#: src/Providers/SafeModeProvider.php:123
+msgid "Factova cannot issue invoices: this site has no usable encryption key. Paid orders wait without an invoice."
+msgstr ""
+
+#: src/Providers/SafeModeProvider.php:125
+msgid "See what to do"
+msgstr ""
+
+#: src/Providers/SafeModeProvider.php:134
+msgid "Factova cannot issue invoices: FACTOVA_SECRET in wp-config.php is not valid (it must be 32 random bytes encoded in base64). Replace it with the line below only if no invoice was issued with it; otherwise restore the original value. Orders are kept pending until then."
+msgstr ""
+
+#: src/Providers/SafeModeProvider.php:135
+msgid "Factova cannot issue invoices: the security keys of wp-config.php are missing or are the sample ones. Add this line to wp-config.php, above \"That's all, stop editing!\", and keep a copy. Orders are kept pending until then."
+msgstr ""
+
+#: src/Providers/SafeModeProvider.php:154
+msgid "Factova is waiting for FACTOVA_SECRET in wp-config.php (see the notice above). Nothing has been issued or sent since then; the orders are listed as pending."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:28
+msgid "Not found."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:29
+msgid "This issuer is managed by an extension that is not active now, so it cannot issue new invoices. Issue it with the main NIF, or reactivate the extension."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:30
+msgid "Confirm in Tools that this site is a copy. Until then nothing is issued."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:31
+msgid "This installation is already in production: no invoice is issued in the test environment."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:32
+msgid "This is the same site as the shop (same address, database and prefix): it cannot be declared a copy. Choose «The real shop» or set WP_ENVIRONMENT_TYPE to production in wp-config.php."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:33
+msgid "Confirm that the production records still pending will not be sent from this installation."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:34
+msgid "The page has expired: reload Pending and confirm again."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:35
+msgid "Confirm that you checked the EU VAT number in VIES and it is valid."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:37
+msgid "The NIF is not valid. Check the letter and the digits."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:38
+msgid "Enter the name or company name (up to 120 characters)."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:39
+msgid "This issuer already has invoices in production: its NIF and name can no longer change. (Invoices of the test environment do not prevent it.)"
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:40
+msgid "Upload the certificate first: it gives the issuer data. If it belongs to a tax agency or a representative, type the NIF and name of your shop in the same form."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:41
+msgid "The NIF and the name of the issuer can only be typed with the certificate of a tax agency or an authorised representative. Upload it in the Certificate tab (choosing that type and typing the data of your shop), or upload the certificate of the issuer itself."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:42
+msgid "The NIF and the name of the issuer come from its certificate and cannot be edited. To change the issuer, upload the certificate of the new holder in the Certificate tab."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:43
+msgid "The certificate does not carry a valid Spanish NIF for this type. Check the type you chose; if the certificate belongs to a tax agency or a representative, choose «Tax agency or authorised representative» and type the data of your shop."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:44
+msgid "The certificate does not carry the name of the holder. Choose «Tax agency or authorised representative» and type the data of your shop."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:45
+msgid "This certificate belongs to the issuer itself (its NIF is in the certificate), not to a tax agency or representative. Choose «Mine, as a natural person», «Representative of my company» or «Electronic seal of my company»: the NIF and the name will come from the certificate."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:46
+msgid "This certificate belongs to a representative of a company (it carries the NIF of the company). Choose «Representative of my company»."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:47
+msgid "This certificate does not carry the NIF and name of a company. If it is your own as a self-employed person, choose «Mine, as a natural person»; if it belongs to a tax agency or a representative, choose that option."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:48
+msgid "There is no certificate to delete."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:49
+msgid "The page has expired: reload Certificate and confirm again."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:50
+msgid "Confirm that you want to delete the certificate."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:51
+msgid "Choose the certificate file (.p12 or .pfx)."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:52
+msgid "The certificate could not be read: check the file and its password."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:53
+msgid "The certificate has expired."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:54
+msgid "The certificate belongs to another NIF. Use the issuer's certificate, or choose «Tax agency or authorised representative» if it submits on the issuer's behalf."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:55
+msgid "Unknown environment."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:56
+msgid "This installation was marked as a copy of the shop: sending to the production AEAT is disabled for good."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:57
+msgid "Production cannot be left once the setup is complete."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:58
+msgid "To go to production, tick every check and type PRODUCCIÓN exactly."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:59
+msgid "Tick the box confirming you reviewed the tax configuration with your adviser."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:60
+msgid "A sale without tax cannot be «subject and not exempt» (S1, S2): choose an exemption (E1-E6) or not subject (N1, N2) for it, with your adviser."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:61
+msgid "A tax mapping is not valid: choose either a qualification or an exemption."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:62
+msgid "A tax rate uses a code that does not exist for VAT: E7 and E8 are only for the IGIC of the Canary Islands, and regime key 21 too. Choose E1-E6 or a regime key of the list."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:63
+msgid "A tax rate cannot be mapped as E2 (export) or E5 (intra-Community supply): Factova decides them for each order in the rows of sales without tax (VIES number, goods or services, destination). Map the rate to what applies to sales in Spain."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:64
+msgid "A case without tax uses a code that does not fit it: E5 is only for goods shipped to a business of another EU country; services to that business are usually N2; the OSS row only admits 17 + N2; and «Other sales without tax» (customers in Spain) cannot use 17 (OSS). Review the row with your adviser."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:65
+msgid "Tick the three boxes to continue."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:66
+msgid "The texts changed while you were reading them. Reload the page and read them again."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:67
+msgid "Give your consent before testing the connection."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:68
+msgid "Upload the certificate before testing the connection."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:69
+msgid "Some steps are not finished yet."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:70
+msgid "Write the reason and type the invoice number exactly to confirm the cancellation."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:71
+msgid "Your WordPress password is not correct."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:72
+msgid "No possible copy is flagged on this site."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:73
+msgid "Confirm that the previous site is no longer in service and upload the certificate again."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:74
+msgid "Confirm that you read the consequences of the recovery."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:75
+msgid "No chain is behind its high-water mark."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:76
+msgid "The AEAT has not answered the last record of this invoice yet. Try again when it does."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:77
+msgid "This invoice is already cancelled."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:78
+msgid "Issuing is paused: this site looks like a copy of the shop."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:79
+msgid "Issuing is blocked: the integrity check of the chain failed."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:80
+msgid "Issuing is blocked: the database looks restored from an older backup."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:81
+msgid "Each line needs a description, a quantity, a price above zero and a reviewed tax rate."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:82
+msgid "Enter the customer name and a valid tax ID (Spanish NIF, EU VAT number or foreign ID with its country)."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:83
+msgid "The total you confirmed does not match the one Factova calculates. Check the lines and confirm again."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:84
+msgid "Type the invoice number exactly to confirm."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:85
+msgid "Choose at least one simplified invoice."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:86
+msgid "Choose the type of corrective invoice and the method."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:87
+msgid "Write the reason for the correction."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:88
+msgid "The simplified invoices belong to different issuers: a replacing invoice can only replace invoices of one issuer."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:89
+msgid "The series chosen for this invoice is not valid (letters-only code, format that starts with it and includes the year)."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:90
+msgid "Write the description of the operation."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:91
+msgid "Enter at least one amount that changes."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:92
+msgid "This operation is not allowed for this invoice (check the type: R5 corrects simplified invoices, R1-R4 the others; a correction cannot change amounts or identifiers; the customer's NIF can only be corrected while the AEAT has rejected the invoice, otherwise issue a corrective invoice)."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:93
+msgid "More than four years have passed since the original invoice."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:94
+msgid "The record would break an AEAT validation rule. Check the amounts and the tax mapping."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:95
+msgid "Above the simplified invoice limit: add the customer and their tax ID."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:96
+msgid "A tax rate has no reviewed tax mapping."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:97
+msgid "This NIF also invoices from another shop or program: give every series its own prefix (for example WA, WS, WR, WRS and WM). The AEAT identifies an invoice by NIF, number and date, also in the test environment, so two systems with the same prefixes would repeat numbers and the AEAT would reject the second one."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:98
+msgid "Answer whether this NIF also issues invoices from another shop or program. Factova needs it to choose series that never repeat a number of the other system."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:99
+msgid "Confirm that you read the warning of the AEAT and the invoice needs no changes."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:100
+msgid "This invoice no longer has a warning of the AEAT to review (it was corrected, cancelled or already marked as reviewed)."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:101
+msgid "Choose a valid day for «Start invoicing from», today or earlier."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:102
+msgid "Factova is already invoicing: «Start invoicing from» can only move to an earlier day, so no paid order is left without its invoice."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:103
+msgid "With this day, orders paid since you installed Factova that are waiting for their invoice would stay without it. Confirm it expressly, or choose an earlier day."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:104
+msgid "Finish the previous steps of the setup first, in order."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:105
+msgid "Each series needs its own code (letters only) and a format that starts with that code, so two kinds can never produce the same number."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:106
+msgid "Choose at least one paid order status to issue the invoice."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:107
+msgid "The invoice number already exists: check the series in Settings."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:108
+msgid "The encryption key has not changed: there is nothing to confirm."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:109
+msgid "Factova is already applying the new key in another window. Wait a moment and reload this page."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:110
+msgid "The new key could not be applied completely, but nothing was lost: your invoices and your certificate are as they were. Try again in a moment."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:111
+msgid "The previous encryption key is no longer available. Reload this page to confirm the change."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:112
+msgid "The shop has invoices now: confirm the new key in Tools."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:113
+msgid "The AEAT chain of fingerprints does not verify: this is not only a key change. Issuing stays blocked; export the data and contact support."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:114
+msgid "A high-water mark is ahead of its chain: the database may also be restored from a backup. Use the restore recovery first."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:115
+msgid "The producer data of this version are not configured yet: no invoice can be issued."
+msgstr ""
+
+#: src/Rest/ErrorMessages.php:117
+msgid "The action could not be completed."
+msgstr ""
+
+#. translators: %s: URL of the AEAT web service.
+#: src/Setup/Consent.php:55
+#, php-format
+msgid "I authorise Factova to send to the AEAT (%s) the billing records of every invoice this shop issues: issuer and customer data, amounts, taxes and fingerprint. Sending is automatic and continuous."
+msgstr ""
+
+#: src/Setup/Consent.php:56
+msgid "I understand that Factova only works in the VERI*FACTU mode and that this mode is kept at least until the end of the calendar year of the first submission."
+msgstr ""
+
+#: src/Setup/Consent.php:57
+#: build/admin.js:68
+msgid "I have reviewed my tax configuration with my adviser; the tax configuration is my responsibility."
+msgstr ""
+
+#: src/Setup/Scope.php:37
+msgid "Do you keep your VAT books through the Immediate Supply of Information (SII)?"
+msgstr ""
+
+#: src/Setup/Scope.php:38
+msgid "Taxpayers of the SII are outside the scope of VERI*FACTU (art. 3.3 of the regulation approved by Royal Decree 1007/2023). Factova must not be used to issue your invoices."
+msgstr ""
+
+#: src/Setup/Scope.php:41
+msgid "Is your tax domicile in the Basque Country or Navarre (foral tax administrations)?"
+msgstr ""
+
+#: src/Setup/Scope.php:42
+msgid "The regulation only applies to taxpayers with their tax domicile in the common territory (art. 1.3 of the regulation approved by Royal Decree 1007/2023); the foral territories have their own systems. Factova must not be used."
+msgstr ""
+
+#: src/Setup/Scope.php:45
+msgid "Do you sell from the Canary Islands, Ceuta or Melilla (IGIC or IPSI instead of VAT)?"
+msgstr ""
+
+#: src/Setup/Scope.php:46
+msgid "IGIC and IPSI are not supported yet: they will be included in Factova 1.1. Until then, Factova cannot issue your invoices."
+msgstr ""
+
+#: src/Setup/Scope.php:49
+msgid "Are you an entity fully exempt from Corporate Income Tax (art. 9.1 of Law 27/2014)?"
+msgstr ""
+
+#: src/Setup/Scope.php:50
+msgid "Entities fully exempt from Corporate Income Tax are outside the scope of the regulation (art. 3.1 of the regulation approved by Royal Decree 1007/2023). Check with your adviser before using a billing system."
+msgstr ""
+
+#: src/Setup/Scope.php:68
+msgid "Answer this question to continue."
+msgstr ""
+
+#: src/Setup/SetupService.php:109
+msgid "PHP 8.2 or later"
+msgstr ""
+
+#: src/Setup/SetupService.php:110
+msgid "WooCommerce 10.0 or later"
+msgstr ""
+
+#: src/Setup/SetupService.php:111
+msgid "InnoDB tables (transactions)"
+msgstr ""
+
+#: src/Setup/SetupService.php:112
+msgid "PHP extensions: openssl, curl, dom, mbstring"
+msgstr ""
+
+#: src/Setup/SetupService.php:113
+msgid "cURL can use the certificate from memory (otherwise a temporary 0600 file is used)"
+msgstr ""
+
+#: src/Setup/SetupService.php:114
+msgid "Site time zone set to a city (e.g. Europe/Madrid)"
+msgstr ""
+
+#: src/Setup/SetupService.php:115
+msgid "Action Scheduler available (sending queue)"
+msgstr ""
+
+#: src/Setup/SetupService.php:116
+msgid "WP-Cron enabled or a real cron calling it"
+msgstr ""
+
+#: src/Setup/SetupService.php:117
+msgid "High-performance order storage (information only)"
+msgstr ""
+
+#: src/Setup/SetupService.php:117
+msgid "Enabled"
+msgstr ""
+
+#: src/Setup/SetupService.php:117
+msgid "Disabled"
+msgstr ""
+
+#: src/Setup/SetupService.php:129
+msgid "FACTOVA_SECRET in wp-config.php is not valid"
+msgstr ""
+
+#: src/Setup/SetupService.php:130
+msgid "Security keys of wp-config.php (missing or the sample ones)"
+msgstr ""
+
+#: src/Setup/SetupService.php:176
+msgid "The security keys of your site changed, so the stored certificate can no longer be read. Upload your certificate again; your invoices are safe."
+msgstr ""
+
+#. translators: %s: surcharge rate, e.g. 5,2.
+#: src/Tax/EquivalenceSurcharge.php:89
+#, php-format
+msgid "Equivalence surcharge %s%%"
+msgstr ""
+
+#: src/Tax/Scenarios.php:142
+msgid "E2 (export) and E5 (intra-Community supply) are not chosen in a tax rate: Factova decides them for each order in the rows of sales without tax (it checks the VIES number, goods or services and the destination). Map this rate to what applies to sales in Spain, or delete the rate in WooCommerce if it is only an «EU zero rate»."
+msgstr ""
+
+#: src/Tax/Scenarios.php:145
+msgid "E5 is only for goods shipped to a business of another EU country (first row). Choose another code for this row."
+msgstr ""
+
+#: src/Tax/Scenarios.php:148
+msgid "Regime key 17 (OSS) is not for sales in Spain: sales to consumers of other EU countries declared in the OSS have their own row. Choose the regime and the reason without tax of your sales in Spain."
+msgstr ""
+
+#: src/Tax/Scenarios.php:151
+msgid "This row only admits 17 + N2, or «Not used»."
+msgstr ""
+
+#: src/Tax/Scenarios.php:154
+msgid "E7 and E8 are only for the IGIC of the Canary Islands, not for VAT."
+msgstr ""
+
+#: src/Tax/Scenarios.php:156
+msgid "The saved code is not valid for this row. Choose one of the list."
+msgstr ""
+
+#: src/Tools/Doctor.php:56
+msgid "Plugin version"
+msgstr ""
+
+#: src/Tools/Doctor.php:57
+msgid "Database version"
+msgstr ""
+
+#: src/Tools/Doctor.php:58
+msgid "Tables (InnoDB)"
+msgstr ""
+
+#: src/Tools/Doctor.php:59
+msgid "Protection triggers"
+msgstr ""
+
+#: src/Tools/Doctor.php:60
+msgid "Installation number"
+msgstr ""
+
+#: src/Tools/Doctor.php:61
+#: build/admin.js:49
+#: build/admin.js:53
+#: build/admin.js:65
+msgid "Environment"
+msgstr ""
+
+#: src/Tools/Doctor.php:62
+msgid "Setup completed"
+msgstr ""
+
+#: src/Tools/Doctor.php:63
+msgid "Producer data of this version"
+msgstr ""
+
+#: src/Tools/Doctor.php:63
+msgid "Pending"
+msgstr ""
+
+#: src/Tools/Doctor.php:65
+msgid "Responsible declaration of this version"
+msgstr ""
+
+#: src/Tools/Doctor.php:65
+msgid "Signed"
+msgstr ""
+
+#: src/Tools/Doctor.php:65
+msgid "Draft (not signed yet; invoices are issued and sent as usual)"
+msgstr ""
+
+#: src/Tools/Doctor.php:66
+#: build/admin.js:47
+#: build/admin.js:54
+msgid "Possible copy of the shop"
+msgstr ""
+
+#: src/Tools/Doctor.php:67
+msgid "Certificate in memory (cURL blobs)"
+msgstr ""
+
+#: src/Tools/Doctor.php:67
+msgid "No (temporary file)"
+msgstr ""
+
+#: src/Tools/Doctor.php:70
+msgid "Time zone"
+msgstr ""
+
+#: src/Tools/Doctor.php:71
+msgid "Encryption key source"
+msgstr ""
+
+#: src/Tools/Exporter.php:182
+msgid "No invoices in this range."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Your session has expired: reload the page."
+msgstr ""
+
+#: build/admin.js:1
+msgid "The action could not be completed. Try again in a few minutes; if it happens again, copy the technical details and send them to support."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Sending"
+msgstr ""
+
+#: build/admin.js:1
+#: build/admin.js:25
+msgid "Accepted"
+msgstr ""
+
+#: build/admin.js:1
+#: build/admin.js:25
+msgid "Rejected"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Replaced"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Unknown"
+msgstr ""
+
+#: build/admin.js:3
+msgid "Technical details (for whoever maintains your site)"
+msgstr ""
+
+#: build/admin.js:3
+msgid "Copied"
+msgstr ""
+
+#: build/admin.js:3
+msgid "Copied."
+msgstr ""
+
+#: build/admin.js:3
+msgid "Copy"
+msgstr ""
+
+#. translators: word the merchant types to confirm going to production.
+#: build/admin.js:4
+msgid "PRODUCTION"
+msgstr ""
+
+#: build/admin.js:4
+msgid "This cannot be undone."
+msgstr ""
+
+#: build/admin.js:4
+msgid "From the first submission to production, invoices have fiscal validity, are numbered from the start in the production series and you cannot go back to test. Test invoices are kept apart."
+msgstr ""
+
+#: build/admin.js:4
+msgid "I have made at least one test order and checked its PDF."
+msgstr ""
+
+#: build/admin.js:4
+msgid "I have checked the taxes (the tax mapping) with my adviser."
+msgstr ""
+
+#: build/admin.js:4
+msgid "I have the certificate I will use in production (the test one may not work)."
+msgstr ""
+
+#: build/admin.js:4
+msgid "I have turned off the invoices of any other plugin."
+msgstr ""
+
+#: build/admin.js:4
+#: build/admin.js:5
+msgid "Go to production"
+msgstr ""
+
+#: build/admin.js:4
+msgid "Before you go to production, check these points:"
+msgstr ""
+
+#: build/admin.js:4
+msgid "Next you will give your consent for production and test the connection again. Until you finish, new orders wait in Pending and are invoiced afterwards."
+msgstr ""
+
+#. translators: %s: word to type (PRODUCTION).
+#: build/admin.js:5
+#, js-format
+msgid "Type %s to confirm"
+msgstr ""
+
+#: build/admin.js:5
+#: build/admin.js:31
+msgid "Back"
+msgstr ""
+
+#: build/admin.js:5
+msgid "Go to production…"
+msgstr ""
+
+#. translators: %s: current value of «Calculate tax based on», e.g. «Customer billing address».
+#: build/admin.js:6
+#, js-format
+msgid "Recommended: in WooCommerce > Settings > Tax, set «Calculate tax based on» to «Customer shipping address» (now: «%s»). Goods are taxed where they are delivered: an order billed in the peninsula and delivered in the Canary Islands, Ceuta or Melilla carries no Spanish VAT, and a delivery to another EU country follows the rules of that country. With another address WooCommerce can charge the wrong VAT, and Factova holds the orders it cannot invoice correctly."
+msgstr ""
+
+#: build/admin.js:6
+msgid "Customer shipping address"
+msgstr ""
+
+#: build/admin.js:6
+msgid "Customer billing address"
+msgstr ""
+
+#: build/admin.js:6
+msgid "Shop base address"
+msgstr ""
+
+#: build/admin.js:6
+msgid "Open WooCommerce > Settings > Tax"
+msgstr ""
+
+#: build/admin.js:6
+msgid "Las Palmas"
+msgstr ""
+
+#: build/admin.js:6
+msgid "Santa Cruz de Tenerife"
+msgstr ""
+
+#: build/admin.js:6
+msgid "Ceuta"
+msgstr ""
+
+#: build/admin.js:6
+msgid "Melilla"
+msgstr ""
+
+#. translators: 1: number of orders, 2: list of provinces.
+#: build/admin.js:7
+#, js-format
+msgid "%1$d order is held because your tax rates of WooCommerce charge VAT in %2$s. Set those provinces at 0 %% (see below) and review it in Pending."
+msgid_plural "%1$d orders are held because your tax rates of WooCommerce charge VAT in %2$s. Set those provinces at 0 %% (see below) and review them in Pending."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin.js:7
+msgid "the Canary Islands, Ceuta or Melilla"
+msgstr ""
+
+#. translators: %s: list of provinces.
+#: build/admin.js:8
+#, js-format
+msgid "Your tax rates of WooCommerce charge VAT in %s (usually through the general rate of Spain). If you ship goods there, set those provinces at 0 %% (see below): otherwise those orders will be held."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Do you ship to the Canary Islands, Ceuta or Melilla?"
+msgstr ""
+
+#: build/admin.js:8
+msgid "They are Spain, but outside the Spanish VAT. Goods shipped there from the peninsula or the Balearic Islands are an export: no VAT, and Factova declares them as such (regime key 02, exemption E2, art. 21 of the VAT law). The customer may have to pay the local tax (IGIC or IPSI) on arrival."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Set it up in WooCommerce > Settings > Tax: 1) in «Calculate tax based on», choose «Customer shipping address» (the goods are taxed where they are delivered); 2) in every tax class (standard, reduced and super-reduced), add four rows with country ES and the provinces GC (Las Palmas), TF (Santa Cruz de Tenerife), CE (Ceuta) and ML (Melilla) at 0 %, and drag them above the general row of Spain. Services and digital products follow other rules: ask your adviser."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Confirm in Tools that this site is a copy. Until then nothing is issued, neither in production nor in test."
+msgstr ""
+
+#: build/admin.js:8
+#: build/admin.js:13
+#: build/admin.js:48
+msgid "Confirm"
+msgstr ""
+
+#: build/admin.js:8
+msgid "This site looks like a copy of the shop: issuing and sending are paused so no invoice number is duplicated."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Resolve it"
+msgstr ""
+
+#: build/admin.js:8
+msgid "The database looks restored from an older backup: issuing is blocked until you recover it."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Recover"
+msgstr ""
+
+#: build/admin.js:8
+msgid "The check that your invoices have not been altered failed: issuing is blocked. Do not edit the database."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Your site now has its own encryption key (FACTOVA_SECRET). Confirm it in Tools to resume issuing. Your invoices are kept, and normally your certificate too."
+msgstr ""
+
+#: build/admin.js:8
+msgid "The security keys of your site changed: issuing is paused until you confirm it in Tools. Your invoices are safe; you will have to upload your certificate again."
+msgstr ""
+
+#: build/admin.js:8
+msgid "The consent texts changed: issuing and sending are paused until you accept them again."
+msgstr ""
+
+#: build/admin.js:8
+msgid "This copy of Factova is incomplete and cannot issue invoices. Install Factova from WordPress.org or contact support."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Factova is not set up yet: orders wait and no invoice is issued or sent until you finish the setup."
+msgstr ""
+
+#: build/admin.js:8
+msgid "The certificate could not be used to send to the AEAT: sending is paused."
+msgstr ""
+
+#: build/admin.js:8
+#: build/admin.js:10
+#: build/admin.js:63
+msgid "Upload the certificate"
+msgstr ""
+
+#: build/admin.js:8
+#: build/admin.js:47
+msgid "Invoices are sent to the test environment of the AEAT: they have no fiscal validity, but the AEAT records and checks them like real ones (repeated numbers too). Do not repeat numbers with another shop that uses your NIF."
+msgstr ""
+
+#. translators: %d: number of orders.
+#: build/admin.js:9
+#, js-format
+msgid "%d order ships goods to the Canary Islands, Ceuta or Melilla and WooCommerce charged it VAT: it is held. Those territories are outside the Spanish VAT. Set them at 0 %% in your tax rates of WooCommerce and review the order in Pending."
+msgid_plural "%d orders ship goods to the Canary Islands, Ceuta or Melilla and WooCommerce charged them VAT: they are held. Those territories are outside the Spanish VAT. Set them at 0 %% in your tax rates of WooCommerce and review the orders in Pending."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin.js:9
+#: build/admin.js:12
+msgid "See the orders"
+msgstr ""
+
+#: build/admin.js:9
+msgid "Your tax rates of WooCommerce charge VAT to the Canary Islands, Ceuta or Melilla, which are outside the Spanish VAT. If you ship goods there, set those provinces at 0 % in WooCommerce: otherwise those orders will be held."
+msgstr ""
+
+#: build/admin.js:9
+msgid "Your tax rates of WooCommerce charge VAT to the Canary Islands, Ceuta or Melilla, which are outside the Spanish VAT. If you ship goods there, set those provinces at 0 % in WooCommerce and, in WooCommerce > Settings > Tax, «Calculate tax based on» = «Customer shipping address»: otherwise those orders will be held."
+msgstr ""
+
+#: build/admin.js:9
+msgid "See how"
+msgstr ""
+
+#: build/admin.js:9
+msgid "Answer whether your NIF also issues invoices from another shop or program. If it does and both use the same series, the AEAT rejects the repeated numbers (also in the test environment). Invoices are still issued meanwhile."
+msgstr ""
+
+#: build/admin.js:9
+msgid "Answer in Settings"
+msgstr ""
+
+#. translators: %d: number of rows of the tax mapping.
+#: build/admin.js:10
+#, js-format
+msgid "%d row of the tax mapping is not reviewed: the orders of that case wait in Pending. Review it in Settings > Taxes and press «Save the tax mapping»."
+msgid_plural "%d rows of the tax mapping are not reviewed: the orders of those cases wait in Pending. Review them in Settings > Taxes and press «Save the tax mapping»."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin.js:10
+#: build/admin.js:57
+msgid "Review the taxes"
+msgstr ""
+
+#: build/admin.js:10
+msgid "The tax address of the issuer is missing or incomplete: complete invoices must show it. Invoices are still issued."
+msgstr ""
+
+#: build/admin.js:10
+#: build/admin.js:54
+msgid "Complete the address"
+msgstr ""
+
+#: build/admin.js:10
+msgid "There is no certificate: invoices are still issued, but nothing is sent to the AEAT. The records wait in the queue until you upload a certificate."
+msgstr ""
+
+#: build/admin.js:10
+msgid "You withdrew your consent: issuing and sending to the AEAT are paused."
+msgstr ""
+
+#: build/admin.js:10
+msgid "Give it again"
+msgstr ""
+
+#: build/admin.js:10
+msgid "The AEAT rejected an invoice. Open it in Invoices, read what the AEAT says and correct it."
+msgstr ""
+
+#: build/admin.js:10
+msgid "See the invoices"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: build/admin.js:11
+#, js-format
+msgid "%d cancelled order needs its corrective invoice. Until you issue it, the AEAT has the sale as charged."
+msgid_plural "%d cancelled orders need their corrective invoices. Until you issue them, the AEAT has the sales as charged."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin.js:11
+#: build/admin.js:51
+msgid "Review"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: build/admin.js:12
+#, js-format
+msgid "%d order is waiting for its invoice. See the reason of each one."
+msgid_plural "%d orders are waiting for their invoice. See the reason of each one."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of refunds.
+#: build/admin.js:13
+#, js-format
+msgid "%d refund is waiting for you to confirm how the VAT is split."
+msgid_plural "%d refunds are waiting for you to confirm how the VAT is split."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of invoices.
+#: build/admin.js:14
+#, js-format
+msgid "%d invoice accepted with this warning. Open it: correct it (subsanación) if needed, or mark it «Reviewed, no changes needed»."
+msgid_plural "%d invoices accepted with this warning. Open each one: correct it (subsanación) if needed, or mark it «Reviewed, no changes needed»."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: date, 2: days left.
+#: build/admin.js:16
+#, js-format
+msgid "Your certificate expires on %1$s (in %2$d days). Renew it and upload the new one."
+msgstr ""
+
+#: build/admin.js:16
+#: build/admin.js:68
+msgid "Change the certificate"
+msgstr ""
+
+#: build/admin.js:16
+msgid "Some invoices have been waiting to be sent for more than 24 hours. Check the connection with the AEAT and the certificate."
+msgstr ""
+
+#: build/admin.js:16
+msgid "Factova could not connect to the AEAT. It tries again on its own: you do not need to do anything."
+msgstr ""
+
+#. translators: %s: names of the plugins.
+#: build/admin.js:17
+#, js-format
+msgid "There is another plugin that makes invoices (%s). Turn its invoices off so you do not have two numberings; its packing slips can stay."
+msgstr ""
+
+#: build/admin.js:17
+msgid "See plugins"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Open the tax settings"
+msgstr ""
+
+#: build/admin.js:17
+msgid "The responsible declaration of this version of Factova is still a draft (not signed yet), so this copy is not a published version. Invoices are issued and sent to the AEAT as usual."
+msgstr ""
+
+#: build/admin.js:17
+msgid "See the declaration"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Needs your attention"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Everything is in order. You have nothing pending."
+msgstr ""
+
+#: build/admin.js:17
+msgid "Blocked"
+msgstr ""
+
+#: build/admin.js:17
+msgid "To do"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Information"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Do not show again"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Factova is ready: it now makes your invoices"
+msgstr ""
+
+#: build/admin.js:17
+msgid "From now on, every paid order gets its invoice and it is sent to the AEAT automatically."
+msgstr ""
+
+#: build/admin.js:17
+msgid "You are in the test environment: the invoices have no fiscal validity. Next steps:"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Make a test order and look at its invoice in Invoices."
+msgstr ""
+
+#: build/admin.js:17
+msgid "Check the taxes with your adviser."
+msgstr ""
+
+#: build/admin.js:17
+msgid "When everything is right, go to production."
+msgstr ""
+
+#: build/admin.js:17
+msgid "You can review the issuer and its tax address in Invoices > Settings > Issuer, and the certificate in Invoices > Certificate, at any time."
+msgstr ""
+
+#: build/admin.js:17
+#: build/admin.js:49
+msgid "Got it"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Address (street and number)"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Address, line 2 (optional)"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Floor, door, building…"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Postcode"
+msgstr ""
+
+#: build/admin.js:17
+msgid "City"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Province"
+msgstr ""
+
+#: build/admin.js:17
+msgid "The certificate belongs to someone else (your tax agency or an authorised person), so it does not say who your shop is. Type the NIF and the name of your shop exactly as they appear in the census of the AEAT (for companies, the company name; for self-employed people, surnames and name)."
+msgstr ""
+
+#: build/admin.js:17
+msgid "The holder of the certificate must be authorised to submit the VERI*FACTU records on behalf of your shop: a power of attorney registered in the e-office of the AEAT (Registro de apoderamientos) or a social collaboration agreement. Without it, the AEAT will reject the submissions."
+msgstr ""
+
+#: build/admin.js:17
+msgid "NIF of your shop"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Companies: the NIF (the old CIF, for example B12345674). Self-employed: DNI or NIE with its letter."
+msgstr ""
+
+#: build/admin.js:17
+msgid "Name or company name of your shop"
+msgstr ""
+
+#: build/admin.js:17
+msgid "As it appears in the census of the AEAT. It is printed on the invoices and sent to the AEAT."
+msgstr ""
+
+#: build/admin.js:17
+msgid "Upload the certificate first: it gives the NIF and the name of the issuer."
+msgstr ""
+
+#: build/admin.js:17
+msgid "NIF"
+msgstr ""
+
+#: build/admin.js:17
+#: build/admin.js:20
+msgid "Name or company name"
+msgstr ""
+
+#: build/admin.js:17
+msgid "They come from your certificate and cannot be edited. To invoice with another NIF, upload the certificate of the new holder in the Certificate tab (only possible while the current issuer has no invoices)."
+msgstr ""
+
+#: build/admin.js:17
+msgid "This issuer already has invoices in production, so its NIF and name can no longer change."
+msgstr ""
+
+#: build/admin.js:17
+msgid "Tax address"
+msgstr ""
+
+#: build/admin.js:17
+msgid "The tax address is missing or incomplete. Invoices are still issued, but complete invoices must show it: fill in at least the street, the postcode and the city."
+msgstr ""
+
+#: build/admin.js:17
+msgid "It is printed on every invoice. It must be your tax address (the one in the census of the AEAT), which may differ from the address of the shop or the warehouse. If you change it, only the next invoices show the new one."
+msgstr ""
+
+#: build/admin.js:17
+msgid "We have filled in the address of your shop (WooCommerce > Settings > General). Check that it is your tax address before saving."
+msgstr ""
+
+#: build/admin.js:17
+msgid "Use the address of the shop in WooCommerce"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Fill in at least the street, the postcode and the city."
+msgstr ""
+
+#: build/admin.js:17
+msgid "(saved, not valid here)"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Not reviewed"
+msgstr ""
+
+#: build/admin.js:17
+msgid "Not reviewed: press Save to confirm the recommended one"
+msgstr ""
+
+#. translators: 1: regime key with its description, 2: qualification or exemption with its description.
+#: build/admin.js:18
+#, js-format
+msgid "Recommended: %1$s + %2$s"
+msgstr ""
+
+#: build/admin.js:18
+msgid "No recommendation: it depends on why the sale has no VAT. Ask your adviser."
+msgstr ""
+
+#: build/admin.js:18
+msgid "Use the recommended one"
+msgstr ""
+
+#: build/admin.js:18
+msgid "Regime key"
+msgstr ""
+
+#: build/admin.js:18
+#: build/admin.js:27
+msgid "Qualification or exemption"
+msgstr ""
+
+#: build/admin.js:18
+msgid "— Not used: hold these orders —"
+msgstr ""
+
+#: build/admin.js:18
+msgid "— Choose —"
+msgstr ""
+
+#: build/admin.js:18
+msgid "Tax mapping (review it with your adviser)"
+msgstr ""
+
+#: build/admin.js:18
+msgid "Rate or scenario"
+msgstr ""
+
+#: build/admin.js:18
+msgid "The VAT regime of the sale. Almost every shop uses 01 (general regime); 02 for exports; 18 for sales to retailers under the equivalence surcharge."
+msgstr ""
+
+#: build/admin.js:18
+msgid "Whether the sale carries VAT. With VAT: S1 (S2 if the customer pays it, reverse charge). Without VAT, the reason: exempt (E1-E6, with its article of the VAT law) or not subject (N1, N2)."
+msgstr ""
+
+#. translators: 1: rate name, 2: percentage, 3: country.
+#: build/admin.js:19
+#, js-format
+msgid "%1$s (%2$s %%, %3$s)"
+msgstr ""
+
+#: build/admin.js:19
+msgid "Goods shipped to a business of another EU country with a valid EU VAT number (intra-Community supply)"
+msgstr ""
+
+#: build/admin.js:19
+msgid "Services and products without shipping to a business of another EU country with a valid EU VAT number"
+msgstr ""
+
+#: build/admin.js:19
+msgid "Consumers of other EU countries without VAT, declared in the OSS (optional)"
+msgstr ""
+
+#: build/admin.js:19
+msgid "Export (customer outside the EU; goods to the Canary Islands, Ceuta or Melilla)"
+msgstr ""
+
+#: build/admin.js:19
+msgid "Other sales without tax (customers in Spain)"
+msgstr ""
+
+#: build/admin.js:19
+msgid "Sales without tax (0 %) need a reason: an exemption (E1: art. 20 of the VAT law, for example education or health; E2: exports; E5: intra-Community supplies of goods…) or «not subject» (N1: art. 7 and 14 of the VAT law; N2: located outside Spain, for example services to a business of another EU country). S1 and S2 are only for sales with VAT. Choose them with your adviser."
+msgstr ""
+
+#: build/admin.js:19
+msgid "If in doubt, show this table to your adviser: these are the official codes of the AEAT (the same as in the SII). «Recommended» is what a usual shop uses; it is never applied for you."
+msgstr ""
+
+#: build/admin.js:19
+msgid "Country (ISO code)"
+msgstr ""
+
+#: build/admin.js:19
+msgid "Country"
+msgstr ""
+
+#: build/admin.js:19
+msgid "Customer (optional)"
+msgstr ""
+
+#. translators: %s: limit of the simplified invoice, e.g. 400,00 €.
+#: build/admin.js:20
+#, js-format
+msgid "If you leave it empty, it will be a simplified invoice (ticket), only possible up to %s. If the customer is a company or self-employed and needs to deduct the VAT, fill it in."
+msgstr ""
+
+#: build/admin.js:20
+msgid "Address of the customer: a complete invoice to a business or professional must show it."
+msgstr ""
+
+#: build/admin.js:20
+#: build/admin.js:21
+msgid "Back to the invoice"
+msgstr ""
+
+#: build/admin.js:20
+msgid "Close"
+msgstr ""
+
+#: build/admin.js:20
+msgid "This creates a billing record that will be sent to the AEAT and can never be changed or deleted."
+msgstr ""
+
+#. translators: %s: invoice number.
+#: build/admin.js:21
+#, js-format
+msgid "Record created for invoice %s. It will be sent to the AEAT automatically."
+msgstr ""
+
+#: build/admin.js:21
+#: build/admin.js:33
+#: build/admin.js:36
+#: build/admin.js:47
+#: build/admin.js:62
+#: build/deactivation.js:1
+msgid "Cancel"
+msgstr ""
+
+#: build/admin.js:21
+msgid "← Back to the invoice"
+msgstr ""
+
+#: build/admin.js:21
+#: build/admin.js:54
+msgid "New manual invoice"
+msgstr ""
+
+#: build/admin.js:21
+msgid "Issue the invoice"
+msgstr ""
+
+#: build/admin.js:21
+msgid "There is no reviewed tax rate: review the tax mapping in Settings first."
+msgstr ""
+
+#. translators: %d: line number.
+#: build/admin.js:21
+#, js-format
+msgid "Line %d"
+msgstr ""
+
+#: build/admin.js:21
+msgid "Quantity"
+msgstr ""
+
+#: build/admin.js:21
+msgid "Unit price without tax (€)"
+msgstr ""
+
+#: build/admin.js:21
+msgid "Tax rate"
+msgstr ""
+
+#: build/admin.js:21
+msgid "Choose…"
+msgstr ""
+
+#: build/admin.js:21
+msgid "Add a line"
+msgstr ""
+
+#: build/admin.js:21
+msgid "Issuer (company or self-employed)"
+msgstr ""
+
+#: build/admin.js:21
+msgid "Main issuer"
+msgstr ""
+
+#: build/admin.js:21
+#: build/admin.js:24
+msgid "Description of the operation"
+msgstr ""
+
+#: build/admin.js:21
+msgid "It is printed on the invoice and sent to the AEAT. It comes from Settings; change it here if this sale is different."
+msgstr ""
+
+#: build/admin.js:21
+msgid "You are going to issue:"
+msgstr ""
+
+#. translators: 1: number of lines, 2: base, 3: tax, 4: total.
+#: build/admin.js:22
+#, js-format
+msgid "%1$d line(s) · Base %2$s · Tax %3$s · Total %4$s"
+msgstr ""
+
+#. translators: %s: total of the invoice.
+#: build/admin.js:23
+#, js-format
+msgid "I have checked the amounts: the total is %s. This invoice will be sent to the AEAT and cannot be deleted."
+msgstr ""
+
+#: build/admin.js:23
+#: build/admin.js:54
+msgid "Turn tickets into a complete invoice (F3)"
+msgstr ""
+
+#: build/admin.js:23
+msgid "Issue the replacing invoice"
+msgstr ""
+
+#: build/admin.js:23
+msgid "A complete invoice (F3) replaces one or more simplified invoices when the customer asks for their tax data afterwards. Corrective R5 invoices of those tickets are deducted."
+msgstr ""
+
+#: build/admin.js:23
+msgid "Simplified invoices to replace"
+msgstr ""
+
+#: build/admin.js:23
+msgid "No simplified invoices."
+msgstr ""
+
+#: build/admin.js:23
+msgid "Search by number or order"
+msgstr ""
+
+#. translators: 1: number of tickets, 2: total.
+#: build/admin.js:24
+#, js-format
+msgid "Chosen: %1$d · Total %2$s"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Type the number of the first ticket chosen to confirm"
+msgstr ""
+
+#. translators: %s: invoice number.
+#: build/admin.js:25
+#, js-format
+msgid "Type %s"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Choose at least one ticket above."
+msgstr ""
+
+#: build/admin.js:25
+msgid "R5 – correction of a simplified invoice"
+msgstr ""
+
+#: build/admin.js:25
+msgid "R1 – error in law or art. 80.One, Two and Six of the VAT Law (returns, discounts)"
+msgstr ""
+
+#: build/admin.js:25
+msgid "R2 – art. 80.Three (insolvency proceedings of the customer)"
+msgstr ""
+
+#: build/admin.js:25
+msgid "R3 – art. 80.Four (bad debts)"
+msgstr ""
+
+#: build/admin.js:25
+msgid "R4 – other causes"
+msgstr ""
+
+#. translators: 1: rate, 2: original base.
+#: build/admin.js:25
+#, js-format
+msgid "Change of the base at %1$s %% (original base %2$s), €"
+msgstr ""
+
+#. translators: 1: rate, 2: original base.
+#: build/admin.js:25
+#, js-format
+msgid "Corrected base at %1$s %% (original base %2$s), €"
+msgstr ""
+
+#. translators: %s: invoice number.
+#: build/admin.js:25
+#, js-format
+msgid "Corrective invoice of %s"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Issue the corrective invoice"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Method"
+msgstr ""
+
+#: build/admin.js:25
+msgid "By differences: enter only what changes (negative to reduce)"
+msgstr ""
+
+#: build/admin.js:25
+msgid "By substitution: enter the whole corrected base of each line"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Reason (printed on the invoice)"
+msgstr ""
+
+#: build/admin.js:25
+msgid "The tax amount of each line is calculated with its rate."
+msgstr ""
+
+#. translators: %s: invoice number.
+#: build/admin.js:25
+#: build/admin.js:31
+#, js-format
+msgid "Type the invoice number (%s) to confirm"
+msgstr ""
+
+#. translators: %s: invoice number.
+#: build/admin.js:25
+#, js-format
+msgid "Correct the record of %s (subsanación)"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Create the correction record"
+msgstr ""
+
+#: build/admin.js:25
+msgid "A correction fixes data of the record that do not change the invoice: the description and the regime key, qualification or exemption of each line (and the customer, only while the AEAT has the invoice rejected). Amounts and number are corrected with a corrective invoice."
+msgstr ""
+
+#. translators: 1: error code of the AEAT, 2: its text.
+#: build/admin.js:25
+#, js-format
+msgid "The AEAT answered: %1$d · %2$s"
+msgstr ""
+
+#: build/admin.js:25
+msgid "The AEAT does not find this NIF with this name in its census (error 1239). Ask your customer for the NIF and the name exactly as Hacienda has them (for companies, the company name; for self-employed people, surnames and name) and correct them here."
+msgstr ""
+
+#: build/admin.js:25
+msgid "The AEAT has rejected this invoice, so its customer can still be corrected. Once the AEAT accepts it, a different customer or name needs a corrective invoice."
+msgstr ""
+
+#: build/admin.js:25
+msgid "Name or company name of the customer"
+msgstr ""
+
+#: build/admin.js:25
+msgid "NIF of the customer"
+msgstr ""
+
+#: build/admin.js:25
+msgid "With another NIF the invoice no longer shows the address of the previous customer. Type the address of this customer (it is printed on the invoice; leave it empty if you do not have it)."
+msgstr ""
+
+#: build/admin.js:25
+msgid "New description of the operation (empty: unchanged)"
+msgstr ""
+
+#. translators: %s: rate.
+#: build/admin.js:25
+#, js-format
+msgid "Regime key of the line at %s %%"
+msgstr ""
+
+#. translators: %s: rate.
+#: build/admin.js:25
+#, js-format
+msgid "Qualification or exemption of the line at %s %%"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Corrects"
+msgstr ""
+
+#: build/admin.js:25
+msgid "No data (ticket)"
+msgstr ""
+
+#: build/admin.js:25
+msgid "No invoice matches these filters."
+msgstr ""
+
+#: build/admin.js:25
+msgid "There are no invoices yet. They are made on their own when an order is paid (or completed, depending on your settings). Do you want to see it? Make a test order."
+msgstr ""
+
+#: build/admin.js:25
+msgid "Create a manual invoice"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Cancellation"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Correction"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Invoice record"
+msgstr ""
+
+#. translators: %s: local date and time.
+#: build/admin.js:26
+#, js-format
+msgid "Accepted by the AEAT on %s."
+msgstr ""
+
+#: build/admin.js:26
+msgid "Accepted by the AEAT."
+msgstr ""
+
+#: build/admin.js:26
+msgid "Accepted with errors: the AEAT admitted it but warns about a problem. Read its message below."
+msgstr ""
+
+#: build/admin.js:26
+msgid "Rejected: the AEAT did not admit it. Read its message below and correct it."
+msgstr ""
+
+#: build/admin.js:26
+msgid "Replaced by a later record."
+msgstr ""
+
+#: build/admin.js:26
+msgid "Pending sending: Factova will send it in the next few minutes."
+msgstr ""
+
+#: build/admin.js:26
+msgid "State at the AEAT"
+msgstr ""
+
+#: build/admin.js:26
+msgid "If the warning needs a change, correct the record (subsanación). If you checked it and nothing has to change, mark it as reviewed: the warning leaves the Overview. It is recorded in the event log; the invoice and its record at the AEAT do not change."
+msgstr ""
+
+#: build/admin.js:26
+msgid "Marked as reviewed: the warning leaves the Overview."
+msgstr ""
+
+#: build/admin.js:26
+msgid "Reviewed, no changes needed"
+msgstr ""
+
+#: build/admin.js:26
+msgid "You marked the warning of the AEAT as reviewed."
+msgstr ""
+
+#: build/admin.js:26
+msgid "Corrective invoices"
+msgstr ""
+
+#. translators: %s: amount.
+#: build/admin.js:27
+#, js-format
+msgid "Balance after the corrective invoices: %s"
+msgstr ""
+
+#: build/admin.js:27
+msgid "Download PDF"
+msgstr ""
+
+#: build/admin.js:27
+msgid "Tax breakdown"
+msgstr ""
+
+#: build/admin.js:27
+msgid "Tax type"
+msgstr ""
+
+#: build/admin.js:27
+msgid "Regime"
+msgstr ""
+
+#: build/admin.js:27
+msgid "Base"
+msgstr ""
+
+#: build/admin.js:27
+msgid "Tax amount"
+msgstr ""
+
+#: build/admin.js:27
+msgid "What the AEAT says"
+msgstr ""
+
+#. translators: %s: error code of the AEAT.
+#: build/admin.js:28
+#, js-format
+msgid "(code %s)"
+msgstr ""
+
+#. translators: %s: secure verification code.
+#: build/admin.js:29
+#, js-format
+msgid "Secure verification code: %s"
+msgstr ""
+
+#: build/admin.js:29
+msgid "Technical details (fingerprint and XML)"
+msgstr ""
+
+#: build/admin.js:29
+msgid "Billing records"
+msgstr ""
+
+#. translators: 1: record kind, 2: sequence, 3: AEAT status.
+#: build/admin.js:30
+#, js-format
+msgid "%1$s · #%2$d · %3$s"
+msgstr ""
+
+#: build/admin.js:30
+msgid "Fingerprint:"
+msgstr ""
+
+#: build/admin.js:30
+msgid "Correct the record (subsanación)"
+msgstr ""
+
+#: build/admin.js:30
+msgid "Cancel this invoice"
+msgstr ""
+
+#: build/admin.js:30
+msgid "Cancel only an invoice issued by mistake (the operation never happened). A refund or a discount is corrected with a corrective invoice, not with a cancellation. The number is never reused."
+msgstr ""
+
+#: build/admin.js:30
+msgid "Reason (kept in the event log)"
+msgstr ""
+
+#: build/admin.js:31
+msgid "The cancellation record was created and will be sent to the AEAT."
+msgstr ""
+
+#: build/admin.js:31
+msgid "Create the cancellation record"
+msgstr ""
+
+#. translators: %s: order number.
+#: build/admin.js:32
+#, js-format
+msgid "EU VAT number of order #%s"
+msgstr ""
+
+#: build/admin.js:32
+msgid "A sale without VAT to a business of another EU country goes without Spanish VAT only if the VAT number of the customer is valid in VIES, the system of the European Commission. Goods shipped to it are an intra-Community supply (exempt, art. 25 of the VAT law, E5); services and products without shipping are not subject in Spain (the customer pays the VAT in its country) and use their own row of the tax mapping."
+msgstr ""
+
+#: build/admin.js:32
+msgid "Open VIES (European Commission)"
+msgstr ""
+
+#. translators: %s: EU VAT number.
+#: build/admin.js:33
+#, js-format
+msgid "and check the number %s."
+msgstr ""
+
+#: build/admin.js:33
+msgid "Keep the proof (a screenshot or the consultation number) with the order."
+msgstr ""
+
+#: build/admin.js:33
+msgid "If the number is not valid, do not confirm: the sale carries Spanish VAT. Correct the order in WooCommerce and press Issue."
+msgstr ""
+
+#: build/admin.js:33
+msgid "I checked this VAT number in VIES and it is valid. The invoice will be issued without Spanish VAT: goods as an intra-Community supply (E5), services as set in the tax mapping."
+msgstr ""
+
+#: build/admin.js:33
+msgid "Confirm and issue"
+msgstr ""
+
+#. translators: 1: company name, 2: NIF.
+#: build/admin.js:34
+#, js-format
+msgid "%1$s (NIF %2$s)"
+msgstr ""
+
+#. translators: %s: order number.
+#: build/admin.js:35
+#, js-format
+msgid "Invoice order #%s with the main NIF"
+msgstr ""
+
+#: build/admin.js:35
+msgid "The invoice of this sale will be issued by the main company and sent to the AEAT with its NIF. It can never be moved to another NIF afterwards, and a note and an event remain."
+msgstr ""
+
+#. translators: %s: main company with its NIF.
+#: build/admin.js:36
+#, js-format
+msgid "I confirm that this sale is invoiced by the main company: %s."
+msgstr ""
+
+#: build/admin.js:36
+msgid "Invoice with the main NIF"
+msgstr ""
+
+#. translators: 1: amount, 2: order number, 3: date.
+#: build/admin.js:37
+#, js-format
+msgid "Refund of %1$s on order #%2$s (%3$s)"
+msgstr ""
+
+#: build/admin.js:37
+#: build/admin.js:58
+msgctxt "button: issue the invoice now"
+msgid "Issue"
+msgstr ""
+
+#: build/admin.js:37
+msgid "Proposed split, proportional to each tax rate of the invoice. Adjust it if the refund was for specific items."
+msgstr ""
+
+#. translators: 1: VAT rate with its % sign, 2: gross amount of the invoice at that rate.
+#: build/admin.js:38
+#, js-format
+msgid "Refunded with %1$s VAT (on the invoice: %2$s)"
+msgstr ""
+
+#. translators: 1: sum, 2: refund amount.
+#: build/admin.js:39
+#, js-format
+msgid "Sum: %1$s of %2$s"
+msgstr ""
+
+#: build/admin.js:39
+msgid "Confirm and issue the corrective invoice"
+msgstr ""
+
+#: build/admin.js:39
+msgid "When the order is paid (Processing status)"
+msgstr ""
+
+#: build/admin.js:39
+msgid "When you mark the order as completed (Completed status)"
+msgstr ""
+
+#: build/admin.js:39
+msgid "Recommended: both. The invoice is made as soon as the order is paid."
+msgstr ""
+
+#: build/admin.js:39
+#: build/admin.js:47
+msgid "More information"
+msgstr ""
+
+#: build/admin.js:39
+msgid "Only completed: choose it if you have many cancellations or take cash on delivery. The invoice is issued when you complete the order, so an order cancelled before that needs no invoice. An invoiced order that is cancelled is never deleted: it needs a corrective invoice, which Factova proposes in Pending."
+msgstr ""
+
+#: build/admin.js:39
+msgid "Changing this only affects the next orders: orders already invoiced are not touched."
+msgstr ""
+
+#: build/admin.js:39
+msgid "Start invoicing from"
+msgstr ""
+
+#: build/admin.js:39
+msgid "Factova is already invoicing: this day can only move earlier, so no paid order is left without its invoice. Orders created and paid before it are not invoiced by Factova."
+msgstr ""
+
+#: build/admin.js:39
+msgid "Orders created and paid before this day are not invoiced by Factova (for example, because another system invoiced them). By default, the day you installed Factova: the orders paid while you finish the setup are invoiced when you finish it."
+msgstr ""
+
+#. translators: %d: number of orders.
+#: build/admin.js:40
+#, js-format
+msgid "With this day, %d paid order that is waiting for its invoice would stay without it."
+msgid_plural "With this day, %d paid orders that are waiting for their invoice would stay without it."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin.js:40
+msgid "I confirm it: those orders were invoiced by another system."
+msgstr ""
+
+#: build/admin.js:40
+msgid "Art. 4 of the invoicing regulation (RD 1619/2012) allows simplified invoices (tickets, without the customer’s data) up to 400 €, or up to 3,000 € in retail sales and the other cases listed in that article."
+msgstr ""
+
+#: build/admin.js:40
+msgid "Yes: an online shop that sells to final consumers (individuals), for example clothes, food or gifts."
+msgstr ""
+
+#: build/admin.js:40
+msgid "No: sales to companies or professionals, or wholesale."
+msgstr ""
+
+#. translators: %s: limit of the simplified invoice, e.g. 400,00 €.
+#: build/admin.js:41
+#, js-format
+msgid "What it changes: your limit is now %s. Above it, the customer must give their tax ID to pay, and the invoice is a complete one."
+msgstr ""
+
+#: build/admin.js:41
+msgid "If in doubt, leave it off (400 €) or ask your adviser."
+msgstr ""
+
+#. translators: %s: limit of the simplified invoice, e.g. 400,00 €.
+#: build/admin.js:42
+#, js-format
+msgid "Factova asks for the tax ID only when the law requires it: purchases of more than %s, customers who ask for an invoice and businesses of the EU."
+msgstr ""
+
+#. translators: %s: text of the save button, e.g. «Save the changes».
+#: build/admin.js:43
+#, js-format
+msgid "Press «%s» to apply it."
+msgstr ""
+
+#. translators: %s: list of series prefixes, e.g. «WA, WS, WR, WRS, WM».
+#: build/admin.js:44
+#, js-format
+msgid "We have changed your series to %s so they never repeat a number of your other shop or program."
+msgstr ""
+
+#. translators: %s: list of series prefixes.
+#: build/admin.js:45
+#, js-format
+msgid "Your series already have their own prefixes (%s): nothing to change in them."
+msgstr ""
+
+#. translators: %s: list of series prefixes.
+#: build/admin.js:46
+#, js-format
+msgid "You keep your current series (%s)."
+msgstr ""
+
+#: build/admin.js:46
+msgid "Does this NIF also issue invoices from another shop or program (another WooCommerce, PrestaShop, a till, an invoicing program…)?"
+msgstr ""
+
+#: build/admin.js:46
+msgid "The AEAT identifies each invoice by NIF, number and date, also in its test environment. If two systems use your NIF with the same series (for example S2026–000001), the AEAT rejects the second invoice as «duplicate»."
+msgstr ""
+
+#: build/admin.js:46
+msgid "No, only this shop"
+msgstr ""
+
+#: build/admin.js:46
+msgid "Yes, other systems also invoice with this NIF"
+msgstr ""
+
+#. translators: %s: list of series prefixes.
+#: build/admin.js:47
+#, js-format
+msgid "Factova uses its own series prefixes so it never repeats a number of the other system: %s. Make sure the other system does not use them. If you already have invoices in production, the change only applies to the next ones."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Use WA, WS, WR, WRS and WM"
+msgstr ""
+
+#: build/admin.js:47
+msgid "This image is not a PNG or JPG file (for example, WebP or GIF), so it will not appear on the invoice PDF. Save it as PNG or JPG and choose it again."
+msgstr ""
+
+#: build/admin.js:47
+msgid "This PNG uses 16 bits per colour, which the PDF does not support, so it will not appear on the invoice. Export it as a normal 8-bit PNG, or as JPG, and choose it again."
+msgstr ""
+
+#: build/admin.js:47
+msgid "This PNG is interlaced, which the PDF does not support, so it will not appear on the invoice. Save it as a PNG without interlacing, or as JPG, and choose it again."
+msgstr ""
+
+#: build/admin.js:47
+msgid "The file name does not match the type of image (for example, a JPG named .png), so it will not appear on the invoice. Save it again as PNG or JPG with its right extension."
+msgstr ""
+
+#: build/admin.js:47
+msgid "This image is damaged or cannot be read, so it will not appear on the invoice. Save it again as PNG or JPG and choose it again."
+msgstr ""
+
+#: build/admin.js:47
+msgid "The image file of this logo cannot be found, so it will not appear on the invoice. Choose the logo again."
+msgstr ""
+
+#: build/admin.js:47
+msgid "This logo is too large for the PDF, so it will not appear on the invoice. Save it at a smaller size, for example 1000 px wide, and choose it again."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Logo"
+msgstr ""
+
+#: build/admin.js:47
+msgid "PNG or JPG (a normal 8-bit PNG, not interlaced), better with a white or transparent background. Other formats, such as WebP or GIF, do not appear on the PDF."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Current logo"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Change the logo"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Choose a logo"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Remove"
+msgstr ""
+
+#: build/admin.js:47
+msgid "How do I get the file?"
+msgstr ""
+
+#: build/admin.js:47
+msgid "If the certificate is installed in your browser, export it with its private key as a .p12 or .pfx file: on Windows, from Internet Options > Content > Certificates > Export; on a Mac, from Keychain Access. You choose a password when you export it. If your tax agency submits your taxes, ask them for the file."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Certificate file"
+msgstr ""
+
+#: build/admin.js:47
+msgid ".p12 or .pfx file, up to 50 KB."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Choose the .p12 or .pfx file"
+msgstr ""
+
+#: build/admin.js:47
+msgid "No file chosen"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Certificate password"
+msgstr ""
+
+#: build/admin.js:47
+msgid "The one you chose when you exported it. It is used once and never stored."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Whose is the certificate?"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Your personal certificate if you are self-employed (FNMT «persona física» or DNIe). Factova takes your NIF and your name from it as the issuer of the invoices."
+msgstr ""
+
+#: build/admin.js:47
+msgid "The certificate of the administrator or representative of your company (FNMT «representante de persona jurídica»). Factova takes the NIF and the company name from it as the issuer of the invoices."
+msgstr ""
+
+#: build/admin.js:47
+msgid "A certificate of your company for systems, not for people. Factova takes the NIF and the company name from it. If you do not know what it is, it is not your case."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Your tax agency or an authorised person submits on your behalf with their certificate. You will type the NIF and the name of your shop below."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Mine, as a natural person (self-employed)"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Representative of my company (S.L., S.A., association…)"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Electronic seal of my company"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Tax agency or authorised representative (the certificate is someone else’s)"
+msgstr ""
+
+#: build/admin.js:47
+msgid "The certificate and its key are stored encrypted. They are never shown or exported. Uploading a new one deletes the previous copy."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Your issuer already has invoices in production: the new certificate must belong to the same NIF (when it renews, for example) or be one of a third party authorised by it."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Certificate saved."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Save the certificate"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Natural person (self-employed)"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Representative of the company"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Electronic seal of the company"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Tax agency or authorised representative"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Delete the certificate"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Delete the certificate?"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Factova deletes its encrypted copy of the certificate from this site. Your certificate file and the one installed in your browser are not affected."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Invoices will still be issued, but nothing will be sent to the AEAT: the records wait in the queue until you upload a certificate again. The VERI*FACTU records must reach the AEAT, so upload the new one as soon as possible."
+msgstr ""
+
+#: build/admin.js:47
+msgid "The deletion is recorded in the event log."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Certificate deleted."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Confirm the new encryption key"
+msgstr ""
+
+#: build/admin.js:47
+msgid "The encryption key changed"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Someone added FACTOVA_SECRET, the own encryption key of Factova, to wp-config.php. Your shop already has invoices, so Factova paused issuing until an administrator confirms it. Your invoices are kept, and normally your certificate too."
+msgstr ""
+
+#: build/admin.js:47
+msgid "The security keys of your site changed, so Factova paused issuing for safety. Your invoices are safe. Confirm it with your WordPress password and then upload your certificate again."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Factova checks that nothing was altered with the previous key, protects the internal signatures and your certificate with the new key and opens a new signature period. Nothing is deleted and nothing is sent to the AEAT. Keep a copy of the FACTOVA_SECRET line somewhere safe."
+msgstr ""
+
+#: build/admin.js:47
+msgid "The WordPress security keys or FACTOVA_SECRET changed, so the internal signatures no longer verify. That is not tampering: Factova verifies the AEAT chain of fingerprints, which does not depend on any key, and if it is intact it seals the marks again and opens a new signature period. The certificate was protected with the previous keys and can no longer be read, so you upload it again; a certificate uploaded after the change is kept."
+msgstr ""
+
+#: build/admin.js:47
+#: build/admin.js:48
+#: build/admin.js:49
+msgid "Your WordPress password"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Only to confirm that you are an administrator. It is not stored."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Confirm the new key"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Verify and confirm the key change"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Advanced: own encryption key (optional)"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Your site uses its own encryption key (FACTOVA_SECRET in wp-config.php). Keep a copy of that line somewhere safe: if it is lost, you will have to upload your certificate again. Your invoices are never lost."
+msgstr ""
+
+#: build/admin.js:47
+msgid "You do not need to do anything here. Factova protects your certificate with the security keys of WordPress. If someone changes those keys, you only have to upload your certificate again: no invoice is lost."
+msgstr ""
+
+#: build/admin.js:47
+msgid "For developers, agencies and shops that move to another server: if you prefer a key of its own, which does not change with the security keys of WordPress, add this line to wp-config.php, above \"That's all, stop editing!\", and keep a copy somewhere safe. If the shop already has invoices, Factova will ask you to confirm the new key on this screen; normally your certificate is kept."
+msgstr ""
+
+#: build/admin.js:47
+#: build/admin.js:67
+msgid "Line to add to wp-config.php"
+msgstr ""
+
+#: build/admin.js:47
+msgid "Confirm that this site is a copy"
+msgstr ""
+
+#: build/admin.js:47
+msgid "The key of the plugin has changed; this installation is still marked as a copy, so it never sends to the production AEAT."
+msgstr ""
+
+#: build/admin.js:47
+msgid "This installation is marked as a copy, but the mark could not be verified."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Until you confirm it, nothing is issued, neither in production nor in test. If this is the real shop, do not confirm: contact support."
+msgstr ""
+
+#: build/admin.js:47
+msgid "It is a copy: confirm"
+msgstr ""
+
+#: build/admin.js:47
+msgid "This site is set to send to the production AEAT but WordPress reports it is not a production site."
+msgstr ""
+
+#: build/admin.js:47
+msgid "The address, database or folder of this site changed since Factova was set up."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Issuing and sending are paused so a copy never duplicates invoice numbers or forks the chain."
+msgstr ""
+
+#: build/admin.js:47
+msgid "What is this site?"
+msgstr ""
+
+#: build/admin.js:47
+msgid "The real shop (it was moved). The previous site is no longer in service."
+msgstr ""
+
+#: build/admin.js:47
+msgid "A copy (staging or development). It must never send to the production AEAT."
+msgstr ""
+
+#: build/admin.js:47
+msgid "The address, database and prefix of this site are the ones of the shop: it is the shop itself, not a copy. Choose «The real shop», and if WP_ENVIRONMENT_TYPE was changed in wp-config.php, set it back to production."
+msgstr ""
+
+#: build/admin.js:47
+msgid "I confirm the previous site no longer issues invoices."
+msgstr ""
+
+#: build/admin.js:47
+msgid "Upload the certificate again to prove you control it."
+msgstr ""
+
+#: build/admin.js:47
+msgid "This installation gets a new installation number and a test chain, its production certificate is deleted, and sending to the production AEAT is disabled for good. This cannot be undone from the interface."
+msgstr ""
+
+#. translators: %d: number of billing records.
+#: build/admin.js:48
+#, js-format
+msgid "%d production record of this installation is still waiting to be sent to the AEAT. It will never be sent from here."
+msgid_plural "%d production records of this installation are still waiting to be sent to the AEAT. They will never be sent from here."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin.js:48
+msgid "I understand that those records must be sent from the real shop, not from this copy."
+msgstr ""
+
+#: build/admin.js:48
+msgid "The database looks restored from an older backup"
+msgstr ""
+
+#: build/admin.js:48
+msgid "The AEAT may already have records this database lost, so issuing is blocked. Export what you have, check the invoices sent in the AEAT e-office and, for each series, write the last number already issued. Factova will then start a new chain (new installation number) and continue each series after that number, so no number is reused."
+msgstr ""
+
+#: build/admin.js:48
+msgid "Only test chains are affected, but the recovery gives a new installation number to the whole shop: your production invoices will also continue in a new chain (its first record starts a new chain at the AEAT). Numbers and series of production do not change. If in doubt, ask your adviser before confirming."
+msgstr ""
+
+#: build/admin.js:48
+msgid "Some numbers are already filled in from what the AEAT answered (invoices it already had). Check them against the AEAT e-office before confirming: the AEAT may have later numbers too."
+msgstr ""
+
+#. translators: 1: series code, 2: year, 3: environment, 4: next number in the database.
+#: build/admin.js:49
+#, js-format
+msgid "Series %1$s %2$s (%3$s): last number issued (database says next is %4$s)"
+msgstr ""
+
+#: build/admin.js:49
+msgid "I understand that the records lost by the restore are not rebuilt and that a new chain starts."
+msgstr ""
+
+#: build/admin.js:49
+msgid "Start the recovery"
+msgstr ""
+
+#: build/admin.js:49
+msgid "Overview"
+msgstr ""
+
+#: build/admin.js:49
+msgctxt "admin tab"
+msgid "Pending"
+msgstr ""
+
+#: build/admin.js:49
+#: build/admin.js:51
+#: build/admin.js:54
+#: build/admin.js:65
+msgid "Certificate"
+msgstr ""
+
+#: build/admin.js:49
+msgid "Tools"
+msgstr ""
+
+#: build/admin.js:49
+msgid "About"
+msgstr ""
+
+#: build/admin.js:49
+msgid "Welcome to Factova"
+msgstr ""
+
+#: build/admin.js:49
+msgid "Every invoice gets its billing record, chained with the previous one and sent to the AEAT. Records can never be edited or deleted: mistakes are fixed with a correction (subsanación), a corrective invoice or a cancellation."
+msgstr ""
+
+#: build/admin.js:49
+msgid "Test (no fiscal validity)"
+msgstr ""
+
+#: build/admin.js:49
+msgid "Sending to the AEAT: authorised."
+msgstr ""
+
+#: build/admin.js:49
+msgid "Sending to the AEAT: not authorised."
+msgstr ""
+
+#: build/admin.js:49
+msgid "When you have checked everything with your adviser, go to production."
+msgstr ""
+
+#. translators: %d: number of orders.
+#: build/admin.js:50
+#, js-format
+msgid "%d order on hold"
+msgid_plural "%d orders on hold"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of refunds.
+#: build/admin.js:51
+#, js-format
+msgid "%d refund to confirm"
+msgid_plural "%d refunds to confirm"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin.js:51
+msgid "No certificate: sending to the AEAT is waiting."
+msgstr ""
+
+#: build/admin.js:51
+msgid "The stored certificate cannot be read. Upload it again."
+msgstr ""
+
+#. translators: 1: expiry date, 2: days left.
+#: build/admin.js:52
+#, js-format
+msgid "Expires on %1$s (%2$d days)."
+msgstr ""
+
+#: build/admin.js:52
+msgid "Unaltered invoices"
+msgstr ""
+
+#: build/admin.js:52
+msgid "Last check: FAILED. Issuing is blocked."
+msgstr ""
+
+#. translators: %s: local date and time.
+#: build/admin.js:53
+#, js-format
+msgid "Last check: everything is correct (%s)."
+msgstr ""
+
+#: build/admin.js:53
+msgid "Not checked yet: Factova checks every day on its own that no invoice has been altered."
+msgstr ""
+
+#: build/admin.js:53
+msgid "Details of the sending to the AEAT"
+msgstr ""
+
+#: build/admin.js:53
+msgid "No invoice has been sent yet."
+msgstr ""
+
+#: build/admin.js:53
+msgid "Record series"
+msgstr ""
+
+#: build/admin.js:53
+msgid "Records"
+msgstr ""
+
+#: build/admin.js:53
+msgid "Waiting to be sent"
+msgstr ""
+
+#: build/admin.js:53
+msgid "With problems"
+msgstr ""
+
+#: build/admin.js:53
+msgid "Last accepted submission"
+msgstr ""
+
+#: build/admin.js:53
+msgid "Paused"
+msgstr ""
+
+#. translators: %d: number of test records.
+#: build/admin.js:54
+#, js-format
+msgid "%d of tests (not sent)"
+msgstr ""
+
+#: build/admin.js:54
+msgid "Submission refused by the AEAT"
+msgstr ""
+
+#: build/admin.js:54
+msgid "Consent withdrawn"
+msgstr ""
+
+#: build/admin.js:54
+msgid "The tax address of the issuer is missing or incomplete: complete invoices must show it. Complete it in Settings > Issuer. Invoices are still issued."
+msgstr ""
+
+#: build/admin.js:54
+msgid "When a customer asks for an invoice with their data for purchases that already had a ticket."
+msgstr ""
+
+#: build/admin.js:54
+msgid "All"
+msgstr ""
+
+#: build/admin.js:54
+msgid "Show"
+msgstr ""
+
+#: build/admin.js:54
+msgid "All invoices"
+msgstr ""
+
+#: build/admin.js:54
+msgid "Corrective invoices only"
+msgstr ""
+
+#: build/admin.js:54
+msgid "Invoices only (F1, F2, F3)"
+msgstr ""
+
+#: build/admin.js:54
+msgid "AEAT status"
+msgstr ""
+
+#: build/admin.js:54
+msgid "Number or order"
+msgstr ""
+
+#. translators: %s: error code of the AEAT.
+#: build/admin.js:55
+#, js-format
+msgid "Showing the invoices accepted with the warning %s of the AEAT that are still to review."
+msgstr ""
+
+#: build/admin.js:55
+msgid "Showing the invoices accepted with errors that are still to review."
+msgstr ""
+
+#: build/admin.js:55
+msgid "Show all the invoices"
+msgstr ""
+
+#. translators: %d: number of invoices.
+#: build/admin.js:56
+#, js-format
+msgid "%d invoice"
+msgid_plural "%d invoices"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin.js:56
+msgid "Number"
+msgstr ""
+
+#: build/admin.js:56
+#: build/admin.js:57
+msgid "Date"
+msgstr ""
+
+#: build/admin.js:56
+msgid "AEAT"
+msgstr ""
+
+#: build/admin.js:56
+msgid "cancelled"
+msgstr ""
+
+#: build/admin.js:56
+msgid "Cancelled (anulada)"
+msgstr ""
+
+#: build/admin.js:56
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: page, 2: pages.
+#: build/admin.js:57
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: build/admin.js:57
+msgid "Next"
+msgstr ""
+
+#: build/admin.js:57
+msgid "Invoice issued. It will be sent to the AEAT automatically."
+msgstr ""
+
+#: build/admin.js:57
+msgid "Orders waiting for their invoice"
+msgstr ""
+
+#: build/admin.js:57
+msgid "All up to date: no order is waiting for its invoice."
+msgstr ""
+
+#: build/admin.js:57
+msgid "Orders on hold"
+msgstr ""
+
+#: build/admin.js:57
+msgid "Reason"
+msgstr ""
+
+#: build/admin.js:57
+msgid "Actions"
+msgstr ""
+
+#: build/admin.js:57
+msgid "Add the customer’s tax ID"
+msgstr ""
+
+#: build/admin.js:57
+msgid "Correct the order"
+msgstr ""
+
+#: build/admin.js:57
+msgid "Review the numbering"
+msgstr ""
+
+#. translators: 1: corrective invoice type (R1 or R5), 2: amount, 3: invoice number.
+#: build/admin.js:58
+#, js-format
+msgid "Proposed: corrective invoice %1$s for %2$s on invoice %3$s."
+msgstr ""
+
+#: build/admin.js:58
+msgid "Refunds and corrective invoices already issued are deducted."
+msgstr ""
+
+#: build/admin.js:58
+msgid "Issue corrective invoice"
+msgstr ""
+
+#: build/admin.js:58
+msgid "Issue new invoice"
+msgstr ""
+
+#: build/admin.js:58
+msgid "I checked the VAT number…"
+msgstr ""
+
+#: build/admin.js:58
+msgid "Invoice with the main NIF…"
+msgstr ""
+
+#: build/admin.js:58
+msgid "Refunds to confirm"
+msgstr ""
+
+#: build/admin.js:58
+msgid "No refund to confirm."
+msgstr ""
+
+#: build/admin.js:58
+msgid "Orders completed while Factova was deactivated"
+msgstr ""
+
+#: build/admin.js:58
+msgid "Who issues the invoices: NIF, name and tax address, printed on every invoice and sent to the AEAT."
+msgstr ""
+
+#: build/admin.js:58
+msgid "Save the issuer"
+msgstr ""
+
+#: build/admin.js:58
+msgid "Issuer saved."
+msgstr ""
+
+#: build/admin.js:58
+msgid "There is no issuer yet: finish the setup, which takes it from the certificate."
+msgstr ""
+
+#: build/admin.js:58
+#: build/admin.js:61
+msgid "See or change the certificate"
+msgstr ""
+
+#: build/admin.js:58
+#: build/admin.js:68
+msgid "When the invoice is made"
+msgstr ""
+
+#: build/admin.js:58
+msgid "Order statuses that issue the invoice"
+msgstr ""
+
+#: build/admin.js:58
+msgid "Retail sales (simplified invoices up to 3,000 € instead of 400 €)"
+msgstr ""
+
+#: build/admin.js:58
+msgid "Taxes"
+msgstr ""
+
+#: build/admin.js:58
+msgid "I have reviewed this tax configuration with my adviser; it is my responsibility."
+msgstr ""
+
+#: build/admin.js:58
+msgid "Tax mapping saved and reviewed."
+msgstr ""
+
+#: build/admin.js:58
+msgid "Save the tax mapping"
+msgstr ""
+
+#: build/admin.js:58
+msgid "Tick the box that you reviewed it with your adviser to save it."
+msgstr ""
+
+#: build/admin.js:58
+msgid "For shops that sell to retailers under the equivalence surcharge (recargo de equivalencia). When it is on, Factova adds to WooCommerce the surcharge rates paired with your VAT rates (5.2 % with 21 %, 1.4 % with 10 % and 0.5 % with 4 %). Then tick «under the equivalence surcharge» in the profile of each of those customers (Users > the customer): only their orders carry the surcharge, always with a complete invoice. If you do not sell to such retailers, leave it off."
+msgstr ""
+
+#. translators: %d: number of customers.
+#: build/admin.js:59
+#, js-format
+msgid "On. Customers under the surcharge: %d."
+msgstr ""
+
+#: build/admin.js:59
+msgid "Off."
+msgstr ""
+
+#: build/admin.js:59
+msgid "Equivalence surcharge on."
+msgstr ""
+
+#: build/admin.js:59
+msgid "Equivalence surcharge off."
+msgstr ""
+
+#: build/admin.js:59
+msgid "Turn the surcharge off"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Turn the surcharge on"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Turning it off removes the surcharge rates from WooCommerce. Invoices already issued do not change."
+msgstr ""
+
+#: build/admin.js:59
+msgid "EU VAT numbers (VIES)"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Optional. When enabled, the EU VAT numbers typed in the checkout are sent to the VIES service of the European Commission to check them (external service)."
+msgstr ""
+
+#: build/admin.js:59
+msgid "Check EU VAT numbers with VIES"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Remove Spanish VAT in the cart when VIES validates the number (intra-Community supply)"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Send my own VAT number to VIES to get a consultation number for each check"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Look of the PDF"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Template"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Colour of the PDF headers"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Black"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Blue"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Green"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Red"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Purple"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Orange"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Text at the foot of the invoice (optional)"
+msgstr ""
+
+#: build/admin.js:59
+msgid "For example: the registration data of your company in the Commercial Register, or your customer service hours."
+msgstr ""
+
+#: build/admin.js:59
+msgid "Description of the operation on the invoices"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Email alerts"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Send alerts by email (at most one per type and hour)"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Recipients"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Emails separated by commas. Empty: the site administrator."
+msgstr ""
+
+#: build/admin.js:59
+msgid "Advanced: invoice numbering"
+msgstr ""
+
+#: build/admin.js:59
+#: build/admin.js:62
+msgid "Save the changes"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Changing it is optional. Numbers already issued never change; the change applies from the next invoice."
+msgstr ""
+
+#: build/admin.js:59
+msgid "How do I write the format?"
+msgstr ""
+
+#: build/admin.js:59
+msgid "{YYYY} = year with 4 digits · {YY} = year with 2 digits · {NUM:6} = number with 6 digits (000001). The format must start with the prefix."
+msgstr ""
+
+#: build/admin.js:59
+msgid "Complete invoices (F1)"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Simplified invoices (F2)"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Corrective invoices (R1-R4)"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Corrective simplified invoices (R5)"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Manual invoices"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Prefix"
+msgstr ""
+
+#: build/admin.js:59
+msgid "Format"
+msgstr ""
+
+#. translators: %s: example number.
+#: build/admin.js:60
+#, js-format
+msgid "Example: %s"
+msgstr ""
+
+#: build/admin.js:60
+msgid "Connection with the AEAT"
+msgstr ""
+
+#. translators: %s: Test or Production.
+#: build/admin.js:61
+#, js-format
+msgid "Environment: %s."
+msgstr ""
+
+#: build/admin.js:61
+msgid "Consent to send to the AEAT"
+msgstr ""
+
+#. translators: 1: local date and time, 2: Test or Production.
+#: build/admin.js:62
+#, js-format
+msgid "You gave your consent on %1$s (%2$s environment)."
+msgstr ""
+
+#: build/admin.js:62
+msgid "Withdraw the consent"
+msgstr ""
+
+#: build/admin.js:62
+msgid "Not given. Complete the setup to give it."
+msgstr ""
+
+#: build/admin.js:62
+msgid "The tax mapping has changes: it is saved with its own button in Taxes."
+msgstr ""
+
+#: build/admin.js:62
+msgid "No unsaved changes."
+msgstr ""
+
+#: build/admin.js:62
+msgid "Changes saved."
+msgstr ""
+
+#: build/admin.js:62
+msgid "Withdraw the consent?"
+msgstr ""
+
+#: build/admin.js:62
+msgid "In the VERI*FACTU mode a system that issues invoices without sending them is not compliant, so withdrawing the consent pauses both sending and issuing. Orders will stay pending until you give it again in the setup."
+msgstr ""
+
+#: build/admin.js:62
+msgid "Consent withdrawn: issuing and sending are paused."
+msgstr ""
+
+#: build/admin.js:62
+msgid "Withdraw and pause"
+msgstr ""
+
+#: build/admin.js:62
+msgid "Certificate deleted. Invoices are still issued, but sending to the AEAT is waiting until you upload a certificate below."
+msgstr ""
+
+#: build/admin.js:62
+msgid "Holder"
+msgstr ""
+
+#: build/admin.js:62
+msgid "Company"
+msgstr ""
+
+#: build/admin.js:62
+msgid "Sends for"
+msgstr ""
+
+#: build/admin.js:62
+msgid "Issued by"
+msgstr ""
+
+#: build/admin.js:62
+msgid "Valid until"
+msgstr ""
+
+#. translators: 1: date, 2: days left.
+#: build/admin.js:63
+#, js-format
+msgid "%1$s (%2$d days)"
+msgstr ""
+
+#: build/admin.js:63
+msgid "This certificate belongs to a third party: its holder must have a power of attorney or a social collaboration agreement with the AEAT to submit the VERI*FACTU records of your shop."
+msgstr ""
+
+#: build/admin.js:63
+msgid "This certificate is shared by several issuers and is managed by the extension that adds them."
+msgstr ""
+
+#: build/admin.js:63
+msgid "No certificate uploaded yet."
+msgstr ""
+
+#: build/admin.js:63
+msgid "Replace the certificate"
+msgstr ""
+
+#: build/admin.js:63
+msgid "Key confirmed. Your invoices are safe. Upload your certificate again (Certificate tab) so that Factova can send to the AEAT."
+msgstr ""
+
+#: build/admin.js:63
+msgid "Key confirmed. Your certificate is kept and issuing resumes; the orders that were waiting are issued now."
+msgstr ""
+
+#: build/admin.js:63
+msgid "Confirmed."
+msgstr ""
+
+#: build/admin.js:63
+msgid "Resolved."
+msgstr ""
+
+#: build/admin.js:63
+msgid "Recovery done: a new chain starts with the next invoice."
+msgstr ""
+
+#: build/admin.js:63
+msgid "Check that your invoices have not been altered"
+msgstr ""
+
+#: build/admin.js:63
+msgid "Factova checks that no invoice or record has been changed since it was created. It does it on its own every day; here you can run it now. It never changes anything."
+msgstr ""
+
+#. translators: %s: local date and time.
+#: build/admin.js:64
+#, js-format
+msgid "Last check: %s."
+msgstr ""
+
+#: build/admin.js:64
+msgid "The verification found problems. Do not edit the database; export the data and contact support."
+msgstr ""
+
+#: build/admin.js:64
+msgid "Everything is correct: no invoice has been altered."
+msgstr ""
+
+#: build/admin.js:64
+msgid "Verify now"
+msgstr ""
+
+#: build/admin.js:64
+msgid "Export"
+msgstr ""
+
+#: build/admin.js:64
+msgid "Factova never deletes your invoices or records, not even when it is uninstalled. Keep these exports with your accounting documents."
+msgstr ""
+
+#: build/admin.js:64
+msgid "From"
+msgstr ""
+
+#: build/admin.js:64
+msgid "To"
+msgstr ""
+
+#: build/admin.js:64
+msgid "Invoices and tax lines (CSV)"
+msgstr ""
+
+#: build/admin.js:64
+msgid "Billing records (XML)"
+msgstr ""
+
+#: build/admin.js:64
+msgid "PDF invoices (ZIP)"
+msgstr ""
+
+#: build/admin.js:64
+#: build/admin.js:65
+msgid "Information for support"
+msgstr ""
+
+#: build/admin.js:64
+msgid "Everything is correct."
+msgstr ""
+
+#. translators: 1: number of points, 2: their names.
+#: build/admin.js:65
+#, js-format
+msgid "There is %1$d point to check: %2$s."
+msgid_plural "There are %1$d points to check: %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin.js:65
+msgid "See the report"
+msgstr ""
+
+#: build/admin.js:65
+#: build/admin.js:67
+msgid "OK"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Check"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Draft: the producer has not filled in and signed the declaration of this version yet."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Download the declaration (PDF)"
+msgstr ""
+
+#: build/admin.js:65
+msgid "The PDF of this declaration is not included in this build."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Scope of this version"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Factova works only in the VERI*FACTU mode, for one taxpayer with its tax domicile in the common territory, with VAT. It cannot be used by taxpayers of the SII or of the Basque Country and Navarre. IGIC and IPSI (Canary Islands, Ceuta and Melilla) will be included in version 1.1."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Responsibility"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Factova is distributed without warranty (GPL). The correct issuing of your invoices and your tax configuration (rates, exemptions, regimes) are your responsibility: review them with your adviser."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Suggested text for your privacy policy"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Factova is complete and free: nothing on this site depends on another version. Factova Pro is a separate extension for shops with more volume, several companies and tax agencies (gestorías)."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Included in Factova"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Invoices from orders, issued automatically when the order is paid."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Corrective invoices from refunds and cancellations, and manual invoices (F1, F2, F3, R1-R5)."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Sending to the AEAT in the VERI*FACTU mode, with the chain of records and the QR code."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Corrections (subsanación) and cancellations, with the answers of the AEAT."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Two PDF templates with your logo, and email alerts."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Exports of the invoices (CSV), the billing records (XML) and the PDF files."
+msgstr ""
+
+#: build/admin.js:65
+msgid "What Factova Pro adds"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Several companies and shops"
+msgstr ""
+
+#: build/admin.js:65
+msgid "several taxpayers (NIF) in the same shop, series by channel or by rules, and a network panel in multisite."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Peace of mind"
+msgstr ""
+
+#: build/admin.js:65
+msgid "an \"all-square\" check with the AEAT (it asks the AEAT which invoices it has on record and confirms that they match the ones of your shop), alerts by Slack and webhook, and a copy of the alerts to your tax agency (gestoría)."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Tax agencies and accounting"
+msgstr ""
+
+#: build/admin.js:65
+msgid "register book (XLSX), exports to A3, Contasol and Holded, VAT and OSS reports, scheduled sending to your gestoría and read-only access for it."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Volume"
+msgstr ""
+
+#: build/admin.js:65
+msgid "invoicing of earlier periods and corrective invoices in batches, correction by lines, F3 from My account, the tax ID of the customer kept on WooCommerce Subscriptions renewals and the invoice attached to Point of Sale receipts."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Design"
+msgstr ""
+
+#: build/admin.js:65
+msgid "editor of the PDF template, WPML and Polylang."
+msgstr ""
+
+#: build/admin.js:65
+msgid "More information about Factova Pro"
+msgstr ""
+
+#: build/admin.js:65
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: build/admin.js:65
+msgid "The link opens the website of Factova. Nothing is sent from your site."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Factova – VERI*FACTU invoices"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Another invoicing system is active on this site."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Two systems invoicing the same orders produce duplicate numbering and invoices outside VERI*FACTU. If it issues invoices for your orders, turn its invoices off and let Factova issue them; its packing slips can stay. Factova does not block or deactivate anything."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Requirements"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Scope"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Invoice numbering"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Tax configuration"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Consent"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Connection test"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Saved."
+msgstr ""
+
+#: build/admin.js:65
+msgid "Set up Factova"
+msgstr ""
+
+#: build/admin.js:65
+msgid "Setup steps"
+msgstr ""
+
+#. translators: 1: step number, 2: step title.
+#: build/admin.js:65
+#, js-format
+msgid "%1$d. %2$s"
+msgstr ""
+
+#: build/admin.js:65
+msgid "(done)"
+msgstr ""
+
+#: build/admin.js:65
+msgid "(finish the previous step first)"
+msgstr ""
+
+#. translators: 1: step number, 2: number of steps.
+#: build/admin.js:66
+#, js-format
+msgid "Step %1$d of %2$d"
+msgstr ""
+
+#: build/admin.js:66
+msgid "Factova is already set up"
+msgstr ""
+
+#. translators: %s: Test or Production.
+#: build/admin.js:67
+#, js-format
+msgid "It makes and sends your invoices in the %s environment. There is nothing else to activate here: review the state in the Overview and change the data in Settings."
+msgstr ""
+
+#: build/admin.js:67
+msgid "Go to the Overview"
+msgstr ""
+
+#: build/admin.js:67
+msgid "Go to Settings"
+msgstr ""
+
+#: build/admin.js:67
+msgid "Ask your hosting provider to update PHP to version 8.2 or later."
+msgstr ""
+
+#: build/admin.js:67
+msgid "Update WooCommerce from Plugins."
+msgstr ""
+
+#: build/admin.js:67
+msgid "Ask your hosting provider to enable the InnoDB engine of MySQL, then deactivate and activate Factova again."
+msgstr ""
+
+#: build/admin.js:67
+msgid "Ask your hosting provider to enable these PHP extensions: openssl, curl, dom and mbstring."
+msgstr ""
+
+#: build/admin.js:67
+msgid "You do not need to do anything: Factova will use a protected temporary file."
+msgstr ""
+
+#: build/admin.js:67
+msgid "In Settings > General, choose a city in \"Timezone\" (for example, Madrid)."
+msgstr ""
+
+#: build/admin.js:67
+msgid "Update WooCommerce: it includes the task scheduler that Factova needs."
+msgstr ""
+
+#: build/admin.js:67
+msgid "Scheduled tasks depend on visits, so submissions to the AEAT may be delayed if your site has few visits. Ask your hosting provider for a \"real cron\" that calls wp-cron.php every 5 minutes."
+msgstr ""
+
+#: build/admin.js:67
+msgid "Factova cannot protect your certificate with the security keys of this site. Ask whoever maintains your site to add this line to the wp-config.php file, above \"That's all, stop editing!\", and to keep a copy somewhere safe. If FACTOVA_SECRET is already there, it must be the line exactly as Factova gave it."
+msgstr ""
+
+#: build/admin.js:67
+msgid "Missing"
+msgstr ""
+
+#: build/admin.js:67
+msgid "Warning"
+msgstr ""
+
+#: build/admin.js:67
+msgid "Your server meets everything Factova needs."
+msgstr ""
+
+#: build/admin.js:67
+msgid "See the technical details"
+msgstr ""
+
+#: build/admin.js:67
+#: build/admin.js:70
+msgid "Continue"
+msgstr ""
+
+#: build/admin.js:67
+msgid "Factova only covers part of the taxpayers. Answer honestly: any \"yes\" stops the setup."
+msgstr ""
+
+#: build/admin.js:67
+msgid "Factova cannot be used with these answers."
+msgstr ""
+
+#: build/admin.js:67
+msgid "The company or self-employed person who issues the invoices. Its NIF and name come from the certificate you uploaded; here you only add the tax address."
+msgstr ""
+
+#: build/admin.js:67
+msgid "The company or self-employed person who issues the invoices. The data must match the census of the AEAT."
+msgstr ""
+
+#: build/admin.js:67
+#: build/admin.js:68
+msgid "Save and continue"
+msgstr ""
+
+#: build/admin.js:67
+msgid "Every invoice gets a number with a prefix per type of invoice (series): A for complete invoices, S for simplified ones, R and RS for corrective ones and M for manual ones, for example S2026–000001."
+msgstr ""
+
+#: build/admin.js:67
+msgid "The AEAT identifies each invoice by the NIF of the issuer, its number and its date. If another shop or program also invoices with your NIF and uses the same series, both produce the same numbers and the AEAT rejects the second invoice as a duplicate. This also happens in the test environment, so answer before you start testing."
+msgstr ""
+
+#. translators: %s: list of series prefixes.
+#: build/admin.js:68
+#, js-format
+msgid "Series that Factova will use: %s. You can change them later in Settings > Advanced: invoice numbering."
+msgstr ""
+
+#: build/admin.js:68
+msgid "Choose an answer to continue: Factova does not decide it for you."
+msgstr ""
+
+#: build/admin.js:68
+msgid "To send the invoices to the AEAT you need an electronic certificate: the same one you use to log in to the e-office of the AEAT. The usual one is the FNMT certificate of the person or of the company."
+msgstr ""
+
+#: build/admin.js:68
+msgid "If the certificate is yours or your company’s, Factova takes the NIF and the name of the issuer from it, so they always match the certificate. If it belongs to your tax agency or a representative, you type the data of your shop."
+msgstr ""
+
+#: build/admin.js:68
+msgid "Test invoices do not prevent changing the issuer: if you tested with one certificate and will sell with another, upload the new one before going to production. The test invoices of the previous issuer are kept as history."
+msgstr ""
+
+#. translators: 1: holder, 2: date.
+#: build/admin.js:68
+#, js-format
+msgid "Certificate of %1$s, valid until %2$s."
+msgstr ""
+
+#. translators: 1: name of the issuer, 2: NIF.
+#: build/admin.js:68
+#, js-format
+msgid "Issuer of the invoices: %1$s (%2$s)."
+msgstr ""
+
+#: build/admin.js:68
+msgid "Continue with this certificate"
+msgstr ""
+
+#: build/admin.js:68
+msgid "Only an administrator can upload the certificate."
+msgstr ""
+
+#: build/admin.js:68
+msgid "Where do you want to start?"
+msgstr ""
+
+#: build/admin.js:68
+msgid "Test (recommended to start): Factova connects to the test server of the AEAT. The invoices have no fiscal validity and are never sent to your customers."
+msgstr ""
+
+#: build/admin.js:68
+msgid "Production: real invoices with fiscal validity. You cannot go back to test."
+msgstr ""
+
+#: build/admin.js:68
+msgid "This installation was marked as a copy of the shop: production is disabled."
+msgstr ""
+
+#: build/admin.js:68
+msgid "I understand that I will not be able to go back to test."
+msgstr ""
+
+#: build/admin.js:68
+msgid "Factova proposes a mapping for the usual Spanish VAT rates. Check every line with your adviser: the tax configuration is your responsibility."
+msgstr ""
+
+#: build/admin.js:68
+msgid "WooCommerce has no tax rates yet. Create them in WooCommerce > Settings > Tax before issuing invoices."
+msgstr ""
+
+#: build/admin.js:68
+msgid "Retail sales (simplified invoices up to 3,000 €)"
+msgstr ""
+
+#: build/admin.js:68
+msgid "Choose, for each case without tax, whether it is exempt or not subject. Factova does not choose it for you."
+msgstr ""
+
+#: build/admin.js:68
+msgid "Factova needs your explicit consent before it connects to the AEAT. Each box is separate and none is ticked for you."
+msgstr ""
+
+#. translators: 1: local date and time, 2: version of the consent texts.
+#: build/admin.js:69
+#, js-format
+msgid "You accepted these texts on %1$s (version %2$d of the texts). To withdraw the consent, use Settings > Connection with the AEAT > Withdraw the consent."
+msgstr ""
+
+#: build/admin.js:69
+msgid "Consent already given for these texts."
+msgstr ""
+
+#. translators: %s: local date and time.
+#: build/admin.js:70
+#, js-format
+msgid "The texts changed since you accepted them on %s. Read them and accept them again: until then issuing and sending are paused."
+msgstr ""
+
+#: build/admin.js:70
+msgid "I agree, continue"
+msgstr ""
+
+#: build/admin.js:70
+msgid "Your WordPress blocks connections to external sites, so Factova cannot reach the AEAT. Ask whoever maintains your site to allow connections to prewww1.aeat.es and www1.agenciatributaria.gob.es (the WP_HTTP_BLOCK_EXTERNAL constant or the WP_ACCESSIBLE_HOSTS list in wp-config.php)."
+msgstr ""
+
+#: build/admin.js:70
+msgid "The AEAT did not answer in time. It is usually temporary: try again in a few minutes. If it happens again, ask your hosting provider to check outgoing connections on port 443."
+msgstr ""
+
+#: build/admin.js:70
+msgid "Your server cannot find the address of the AEAT. Ask your hosting provider to check the DNS resolution of the server."
+msgstr ""
+
+#: build/admin.js:70
+msgid "Your server cannot open a connection to the AEAT (a firewall may block it). Ask your hosting provider to allow outgoing connections on port 443."
+msgstr ""
+
+#: build/admin.js:70
+msgid "Factova could not use your certificate. Upload it again in the Certificate step and check its password."
+msgstr ""
+
+#: build/admin.js:70
+msgid "The AEAT did not accept your certificate. Check that it has not expired or been revoked, and that it belongs to the issuer or to an authorised representative. You can change it in the Certificate step."
+msgstr ""
+
+#: build/admin.js:70
+msgid "Factova could not connect to the AEAT. Try again in a few minutes; if it happens again, copy the technical details and send them to support."
+msgstr ""
+
+#: build/admin.js:70
+msgid "Factova checks that it can talk to the AEAT with your certificate. No invoice is sent and no record is created."
+msgstr ""
+
+#: build/admin.js:70
+msgid "The AEAT accepted the connection with your certificate."
+msgstr ""
+
+#: build/admin.js:70
+msgid "The connection failed."
+msgstr ""
+
+#: build/admin.js:70
+msgid "Connection correct."
+msgstr ""
+
+#: build/admin.js:70
+msgid "Try again"
+msgstr ""
+
+#: build/admin.js:70
+msgid "Test the connection"
+msgstr ""
+
+#: build/admin.js:70
+msgid "Finish and start issuing"
+msgstr ""
+
+#: build/admin.js:70
+msgid "Steps to finish:"
+msgstr ""
+
+#: build/blocks/order-invoice/index.js:1
+msgid "Order invoice (VERI*FACTU)"
+msgstr ""
+
+#: build/blocks/order-invoice/index.js:1
+msgid "Customers see the link to download their invoice here, or a note that it will arrive by email."
+msgstr ""
+
+#: build/classic-checkout.js:1
+msgid "This NIF/NIE/CIF does not look right. Check the number and the control letter."
+msgstr ""
+
+#: build/deactivation.js:1
+msgid "Deactivate Factova?"
+msgstr ""
+
+#: build/deactivation.js:1
+msgid "While Factova is deactivated, orders that are paid or completed get no invoice and the pending records are not sent to the AEAT. Nothing is deleted: when you activate it again, the orders of this period are listed to issue them. Your invoices and records are kept even if you uninstall the plugin; export them from Invoices > Tools."
+msgstr ""
+
+#: build/deactivation.js:1
+msgid "Deactivate"
+msgstr ""
+
+#: build/deactivation.js:1
+msgid "Export first"
+msgstr ""
+
+#: build/blocks/order-invoice/block.json
+msgctxt "block title"
+msgid "Order invoice (VERI*FACTU)"
+msgstr ""
+
+#: build/blocks/order-invoice/block.json
+msgctxt "block description"
+msgid "Shows the invoice download link in the order confirmation, or tells the customer that the invoice will arrive by email."
+msgstr ""

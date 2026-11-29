@@ -1,0 +1,25 @@
+{
+	"name": "factova",
+	"version": "0.2.10",
+	"private": true,
+	"description": "Factova – VeriFactu: AEAT invoices for WooCommerce (Lite).",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"build": "wp-scripts build --webpack-src-dir=assets/src --output-path=build --webpack-copy-php",
+		"start": "wp-scripts start --webpack-src-dir=assets/src --output-path=build --webpack-copy-php",
+		"lint": "npm run lint:js",
+		"lint:js": "wp-scripts lint-js assets/src",
+		"format": "wp-scripts format assets/src",
+		"test:js": "wp-scripts test-unit-js tests/js"
+	},
+	"devDependencies": {
+		"@woocommerce/dependency-extraction-webpack-plugin": "^5.1.0",
+		"@wordpress/scripts": "^30.0.0",
+		"typescript": "^5.9.3"
+	},
+	"overrides": {
+		"@woocommerce/dependency-extraction-webpack-plugin": {
+			"@wordpress/dependency-extraction-webpack-plugin": "^6.57.0"
+		}
+	}
+}
